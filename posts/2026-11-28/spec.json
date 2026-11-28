@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-28",
+  "theme": "km-reales",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Si el tablero dice *80.000 km*, son 80.000", "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "num", "kicker": "Falso", "title": "El tablero *no alcanza*", "items": [
+      { "t": "Lo que ves es un número", "d": "No te cuenta la historia del auto" },
+      { "t": "Lo que vale es el registro", "d": "Quién lo atendió y con cuántos km" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "En Libreta los km *se pueden bajar*", "sub": "V o F." },
+    { "type": "list", "mark": "check", "kicker": "Falso", "title": "Los km solo van *para adelante*", "items": [
+      { "t": "Cada trabajo guarda los km", "d": "Lo carga el taller, no el dueño" },
+      { "t": "No se borra ni se edita", "d": "Queda firmado por el profesional" },
+      { "t": "Si algo no cierra, se ve", "d": "Los km de cada service, en orden" } ] },
+    { "type": "plate", "plate": "AB 123 CD", "kicker": "¿Vas a comprar un usado?", "title": "Pedí *la patente*", "sub": "Y fijate el historial antes de señar." },
+    { "type": "cta", "title": "Km que *cierran*", "sub": "Empezá el historial de tu auto o tu moto hoy." }
+  ]
+}
