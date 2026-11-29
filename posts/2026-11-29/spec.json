@@ -1,0 +1,49 @@
+{
+  "id": "2026-11-29",
+  "theme": "clientes-recuperar",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.6,
+      "kicker": "Para talleres",
+      "title": "“¿Y el del Cronos?\n*Hace un año*\n*que no viene*”",
+      "say": "¿Y el del Cronos? Hace un año que no viene. Y nadie lo llamó."
+    },
+    {
+      "type": "phone",
+      "dur": 4.4,
+      "title": "La app\n*te los muestra*",
+      "sub": "Vinieron hace 6 a 18 meses y no volvieron.",
+      "screen": {
+        "kind": "captura",
+        "src": "posts/2026-11-29/captura-recuperar.png",
+        "top": 0
+      },
+      "say": "Libreta te muestra los clientes que vinieron hace seis a dieciocho meses y no volvieron."
+    },
+    {
+      "type": "phone",
+      "dur": 4.0,
+      "title": "Sabés *qué le hiciste*",
+      "sub": "El historial queda en la patente.",
+      "screen": {
+        "kind": "historial"
+      },
+      "say": "Y como tenés su historial, sabés qué le hiciste y qué le toca."
+    },
+    {
+      "type": "quote",
+      "dur": 3.6,
+      "text": "Un mensaje a tiempo\n*lo trae de vuelta*.",
+      "say": "Un mensaje a tiempo y vuelve a tu taller, no al de enfrente."
+    },
+    {
+      "type": "cta",
+      "dur": 3.6,
+      "title": "Que tus clientes\n*vuelvan*",
+      "pill": "Gratis para talleres",
+      "say": "Entrá gratis a libretaapp.com."
+    }
+  ]
+}
