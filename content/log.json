@@ -600,5 +600,19 @@
   ],
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=4342459951277885069",
   "notes": "Reel (posteo #43 = inicio del ciclo) con voz en off, ángulo talleres: la sección 'Clientes para recuperar' de Números del taller (captura real recortada, datos de prueba) + historial. Primera escena = frase dicha (ajuste del 23/11), 5 escenas, 19,8 s. Domingo: Metricool da 19 h como la mejor franja (1948) → 19:12. Programado OK en las 3 redes (id 446372553) a las 19:12."
+ },
+ {
+  "id": "2026-11-30",
+  "theme": "historial-al-vender",
+  "format": "carousel",
+  "hook": "¿Verdadero o falso? Un auto bien lavado se vende solo",
+  "scheduled_at": "2026-11-30T20:12:00-03:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "planner_url": "",
+  "notes": "Carrusel (posteo #44 de la rotación), ángulo dueño con V o F sobre una creencia popular (ajuste del resumen del 30/11): el comprador desconfía, 'le hice todo' no alcanza, le cree a un historial cargado por el taller, con link y transferencia al nuevo dueño. 6 láminas. Lunes: Metricool no da pico claro de noche → 20:12 como los lunes anteriores."
  }
 ]

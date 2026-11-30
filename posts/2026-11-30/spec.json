@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30",
+  "theme": "historial-al-vender",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Un auto *bien lavado* se vende solo", "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "x", "kicker": "Falso", "title": "El comprador *desconfía*", "items": [
+      { "t": "Lo lavado se ve en la foto", "d": "Lo que no se ve es lo que pregunta" },
+      { "t": "Pregunta por los services", "d": "Y ahí empiezan las dudas" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Con decir *“le hice todo”* alcanza", "sub": "V o F." },
+    { "type": "list", "mark": "check", "kicker": "Falso", "title": "Le cree a *un historial*", "items": [
+      { "t": "Lo carga el taller", "d": "Cada trabajo, con fecha y km" },
+      { "t": "No se borra ni se edita", "d": "Queda firmado por el profesional" },
+      { "t": "Se lo mandás con un link", "d": "Lo mira antes de venir a verlo" } ] },
+    { "type": "plate", "plate": "AB 123 CD", "kicker": "¿Cerraste la venta?", "title": "El historial *pasa al nuevo dueño*", "sub": "Sigue en la patente, no en tu cajón." },
+    { "type": "cta", "title": "Vendé con *historial*", "sub": "Empezá hoy: que tu mecánico cargue el próximo trabajo." }
+  ]
+}
