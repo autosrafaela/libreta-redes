@@ -603,5 +603,19 @@
     ],
     "lugar": "En la oficina, mirando a cámara; al decir 'Nada' hacé una pausa corta. Una sola toma de 15–20 s.",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-11-30",
+    "tema": "kit-ruta",
+    "gancho": "Se vienen las vacaciones: si te paran en la ruta, ¿tenés todo?",
+    "guion": "Se vienen las vacaciones: si te paran en la ruta, ¿tenés todo? Pasa mucho que el auto está impecable y falta el matafuegos, o la VTV se venció en noviembre y nadie se dio cuenta. Libreta tiene la lista de lo que tenés que llevar y te avisa antes de que venza la VTV, el seguro o el matafuegos. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "Se vienen las vacaciones 🚗 Si te paran en la ruta, ¿tenés todo?\nMatafuegos, balizas, botiquín, chaleco y la VTV al día ✅\nLibreta te arma la lista y te avisa antes de que venza la VTV, el seguro o el matafuegos 📅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Motos #VTV #Vacaciones #Mandatario #Libreta",
+    "pantalla": [
+      "¿TENÉS TODO?",
+      "VTV · MATAFUEGOS",
+      "libretaapp.com"
+    ],
+    "lugar": "Al lado del auto con el baúl abierto (o en la puerta de la oficina). Al decir 'matafuegos', señalalo. Una sola toma de 15–20 s.",
+    "hora_sugerida": "13:00"
   }
 ]
