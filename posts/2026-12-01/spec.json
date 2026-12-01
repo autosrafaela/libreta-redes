@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-01",
+  "theme": "vacaciones-ruta",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "kicker": "Antes de las vacaciones",
+      "title": "“Total, son\n*400 km nomás*”",
+      "say": "Total, son cuatrocientos kilómetros nomás. ¿Qué le va a pasar?"
+    },
+    {
+      "type": "list",
+      "dur": 5.4,
+      "mark": "x",
+      "kicker": "Siempre en la ruta",
+      "title": "Lo que *falla* en enero",
+      "items": [
+        {"t": "Frenos *que chillan*"},
+        {"t": "Una cubierta *lisa*"},
+        {"t": "Una luz *quemada*"},
+        {"t": "La VTV *vencida*"}
+      ],
+      "say": "Frenos que chillan, una cubierta lisa, una luz quemada o la VTV vencida. Siempre en la ruta, nunca en casa."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Sabés *qué le toca*",
+      "sub": "Según los km y el tiempo.",
+      "screen": {
+        "kind": "mantenimiento",
+        "items": [
+          ["Alineación y balanceo", "le toca ahora", 100, "bad"],
+          ["Rotar cubiertas", "en 1.200 km", 85, "soon"],
+          ["Aceite y filtros", "en 3.800 km", 60, "ok"],
+          ["Correa de distribución", "en 23.000 km", 40, "ok"]
+        ]
+      },
+      "say": "Libreta te dice qué le toca a tu auto según los kilómetros y el tiempo. Hacelo antes de salir."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Y te avisa *antes*",
+      "sub": "VTV, seguro, patente, licencia y matafuegos.",
+      "screen": {
+        "kind": "vencimientos",
+        "items": [
+          ["VTV", "18/12/2026", "soon", "en 17 días"],
+          ["Seguro", "05/01/2027", "soon", "en 35 días"],
+          ["Patente", "10/02/2027", "ok", "al día"],
+          ["Licencia", "22/08/2029", "ok", "al día"],
+          ["Matafuegos", "15/03/2027", "ok", "al día"]
+        ]
+      },
+      "say": "Y te avisa al celular antes de que venzan la VTV, el seguro o el matafuegos."
+    },
+    {
+      "type": "hook",
+      "dur": 3.8,
+      "title": "Lo carga\n*tu mecánico*",
+      "sub": "Cada trabajo con fecha y km.",
+      "say": "Lo que le hagas lo carga tu mecánico, y queda todo anotado con fecha y kilómetros."
+    },
+    {
+      "type": "cta",
+      "dur": 4.6,
+      "title": "Que el único problema\nsea *dónde estacionar*",
+      "pill": "Gratis, sin tarjeta",
+      "say": "Que el único problema del viaje sea dónde estacionar. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
