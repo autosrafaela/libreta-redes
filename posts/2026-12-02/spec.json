@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02",
+  "theme": "moto",
+  "format": "image",
+  "slides": [
+    {
+      "type": "phone",
+      "title": "“La moto, si arranca,\n*está bien*”",
+      "sub": "Aceite, cadena y frenos se gastan igual. Con Libreta cada trabajo de tu mecánico queda guardado *por patente*.",
+      "screen": {
+        "kind": "historial",
+        "plate": "A123BCD",
+        "vehicle": "Honda Wave 110 2019",
+        "km": "21.480 km",
+        "items": [
+          [
+            "14/11/2026",
+            "Motos Don Pepe",
+            "Cambio de aceite y filtro",
+            "21.450 km"
+          ],
+          [
+            "03/08/2026",
+            "Motos Don Pepe",
+            "Kit de transmisión",
+            "18.900 km"
+          ],
+          [
+            "10/01/2026",
+            "Motos Don Pepe",
+            "Pastillas de freno",
+            "14.200 km"
+          ]
+        ]
+      }
+    }
+  ]
+}
