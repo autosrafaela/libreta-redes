@@ -631,5 +631,19 @@
   ],
   "lugar": "En la oficina, con un papelito de service escrito a mano en la mano (al decir 'un papelito lo escribe cualquiera', mostralo). Una sola toma.",
   "hora_sugerida": "13:00"
+ },
+ {
+  "fecha": "2026-12-02",
+  "tema": "vencimientos",
+  "gancho": "Hacé la prueba ahora: ¿cuándo te vence la VTV? ¿Y el seguro? ¿Y la licencia?",
+  "guion": "Hacé la prueba ahora: ¿cuándo te vence la VTV? ¿Y el seguro? ¿Y la licencia? En la oficina lo pregunto todo el tiempo y casi nadie sabe sin ir a buscar los papeles. Y siempre te enterás tarde: cuando te paran en la ruta o cuando lo necesitás para un trámite. Con Libreta cargás la fecha una vez y la app te avisa al celular y por mail antes de que venza. VTV, seguro, patente, licencia y hasta el matafuegos. Antes de las vacaciones, dejalo listo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "¿Cuándo te vence la VTV? ¿Y el seguro? 🤔 Si tuviste que pensarlo, este video es para vos.\nCon Libreta cargás la fecha una vez y te avisa al celu antes de que venza: VTV, seguro, patente, licencia y matafuegos 📅✅\nAntes de las vacaciones, dejalo listo 🚗\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #VTV #Seguro #Mandatario #Libreta",
+  "pantalla": [
+   "¿CUÁNDO TE VENCE?",
+   "TE AVISA ANTES 📅",
+   "libretaapp.com"
+  ],
+  "lugar": "Al lado del auto o en la oficina, con el celular en la mano. Al decir 'la app te avisa', mostrá la pantalla a cámara. Una sola toma.",
+  "hora_sugerida": "12:30"
  }
 ]
