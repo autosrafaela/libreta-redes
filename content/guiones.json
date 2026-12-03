@@ -645,5 +645,19 @@
   ],
   "lugar": "Al lado del auto o en la oficina, con el celular en la mano. Al decir 'la app te avisa', mostrá la pantalla a cámara. Una sola toma.",
   "hora_sugerida": "12:30"
+ },
+ {
+  "fecha": "2026-12-03",
+  "tema": "datos-cuidados",
+  "gancho": "Si mi mecánico carga mi patente en Libreta, ¿ve mis datos?",
+  "guion": "Si mi mecánico carga mi patente en Libreta, ¿ve mis datos? Es lo primero que me preguntan cuando les cuento de la app. Y la respuesta es no. Cuando el taller busca la patente, ve el vehículo: marca, modelo, kilómetros y los trabajos que se le hicieron. Tus datos personales, no. Eso queda para vos. Y lo que carga queda firmado con su nombre: no se borra ni se edita. El auto tiene historial; vos, tu privacidad. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "Si tu mecánico carga tu patente en Libreta, ¿ve tus datos? 🤔\nNo: el taller ve el vehículo (marca, modelo, km y trabajos), tus datos personales no 🔒\nY lo que carga queda firmado con su nombre, sin borrar ni editar ✅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Mecanica #Taller #Mandatario #Libreta",
+  "pantalla": [
+   "¿VE MIS DATOS?",
+   "VE EL AUTO, NO A VOS 🔒",
+   "libretaapp.com"
+  ],
+  "lugar": "En la oficina o al lado del auto, mostrando la patente. Una sola toma, 30 segundos.",
+  "hora_sugerida": "13:00"
  }
 ]
