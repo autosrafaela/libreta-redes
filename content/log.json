@@ -642,5 +642,19 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=5605841937711647324",
     "notes": "Imagen (posteo #46 de la rotación), ángulo dueño con creencia popular dicha como título (ajuste del 30/11): 'la moto, si arranca, está bien' → aceite, cadena y frenos se gastan igual; historial de moto por patente cargado por el mecánico (Honda Wave ficticia, A123BCD, Motos Don Pepe). Miércoles: Metricool da 21 h como la mejor (1923) → 21:12. Programado OK en las 3 redes (id 450936656) a las 21:12."
+  },
+  {
+    "id": "2026-12-03",
+    "theme": "directorio-talleres",
+    "format": "carousel",
+    "hook": "¿Verdadero o falso? Si tiene 5 estrellas, es buen taller",
+    "scheduled_at": "2026-12-03T21:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "planner_url": null,
+    "notes": "Carrusel (posteo #47 de la rotación), ángulo dueño con V o F sobre una creencia popular (ajuste del 30/11): las estrellas no dicen quién opinó; en Libreta los talleres se verifican (CUIT/DNI + fotos, tilde azul) y opinan solo clientes con un trabajo cargado. Láminas 5 y 6 con capturas reales (perfil público y directorio, datos de prueba). Jueves: Metricool da 21 h como la mejor (1908) → 21:12."
   }
 ]

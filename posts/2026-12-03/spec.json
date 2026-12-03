@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-03",
+  "theme": "directorio-talleres",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Si tiene *5 estrellas*, es buen taller", "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "x", "kicker": "Falso (no siempre)", "title": "¿Quién puso *esas estrellas*?", "items": [
+      { "t": "Cualquiera puede opinar", "d": "Aunque nunca le haya llevado el auto" },
+      { "t": "No sabés si fue cliente", "d": "Ni qué trabajo le hicieron" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Cualquiera puede decir *que es mecánico*", "sub": "V o F." },
+    { "type": "list", "mark": "check", "kicker": "Verdadero… pero en Libreta no", "title": "En Libreta *se verifica*", "items": [
+      { "t": "CUIT o DNI", "d": "Y fotos del local" },
+      { "t": "Tilde azul", "d": "Al lado del nombre del taller" },
+      { "t": "Cada trabajo, firmado", "d": "Con su nombre, en el historial de tu auto" } ] },
+    { "type": "phone", "title": "Opinan solo\n*clientes reales*", "sub": "Para opinar, el taller tuvo que cargar un trabajo en tu vehículo.", "screen": { "kind": "captura", "src": "posts/2026-12-03/captura-perfil.png", "top": 0 } },
+    { "type": "phone", "title": "Buscá por\n*rubro y ciudad*", "sub": "Mecánica, gomería, frenos, tapicería y más. Taller de ejemplo.", "screen": { "kind": "captura", "src": "posts/2026-12-03/captura-directorio.png", "top": 0 } },
+    { "type": "cta", "title": "Elegí taller\n*con datos*", "sub": "Talleres verificados y opiniones de clientes con un trabajo real." }
+  ]
+}
