@@ -659,5 +659,19 @@
   ],
   "lugar": "En la oficina o al lado del auto, mostrando la patente. Una sola toma, 30 segundos.",
   "hora_sugerida": "13:00"
+ },
+ {
+  "fecha": "2026-12-04",
+  "tema": "empezar-de-cero",
+  "gancho": "Firmás la transferencia de un usado y te pregunto: ¿te dieron algún papel del service?",
+  "guion": "Firmás la transferencia de un usado y te pregunto: ¿te dieron algún papel del service? Casi siempre, nada. Y pensás: bueno, ese auto no tiene historia. Error: la historia arranca hoy. Llevalo a tu mecánico, que le haga lo primero que le toque, y pedile que lo cargue en Libreta con tu patente. Queda con fecha, kilómetros y la firma del taller, y nadie lo puede borrar. El día que lo vendas vos, no vas a tener que decir \"confiá en mí\". Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "¿Compraste un usado sin un solo papel del service? 🚗\nNo pasa nada: el historial arranca hoy, con el primer trabajo que te cargue tu mecánico ✅\n👉 Entrá gratis a libretaapp.com (link en la bio)\n#Rafaela #Santafe #Autos #Usados #Transferencia #Libreta",
+  "pantalla": [
+   "¿Papeles del service?",
+   "Arrancá hoy",
+   "libretaapp.com"
+  ],
+  "lugar": "En la oficina, con una carpeta de transferencia en la mano (o al lado de un auto)",
+  "hora_sugerida": "13:00"
  }
 ]
