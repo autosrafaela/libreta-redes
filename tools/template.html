@@ -130,6 +130,11 @@ function screen(s){
     return head + `<div class="st">Informe para el comprador</div>` + vhead + items.map(i => a(`<div class="c row"><div>${esc(i)}</div><span class="tag ok">✓</span></div>`)).join('')
       + a(`<div class="c" style="border-color:var(--a)"><div style="font:700 23px Barlow">Cada trabajo con la firma del taller</div><div class="mu" style="font:500 20px Barlow;margin-top:4px">Nadie lo puede borrar ni editar</div></div>`);
   }
+  if (k === 'turno' && s.items) {
+    // items: [fecha y hora, taller, clase de tag, texto del tag, detalle?]; el botón de Google Calendar va después del primero
+    return head + `<div class="st">Mis turnos</div>` + s.items.map((i, j) => a(`<div class="c"><div class="row"><div>${esc(i[0])}<small>${esc(i[1])}</small></div><span class="tag ${i[2]}">${esc(i[3])}</span></div>${i[4] ? `<div class="mu" style="font:500 20px Barlow;margin-top:8px">${esc(i[4])}</div>` : ''}</div>`)
+      + (j === 0 ? a(`<div class="c row"><div>Agregar a Google Calendar</div><span class="tag soon">+</span></div>`) : '')).join('');
+  }
   if (k === 'turno') {
     return head + `<div class="st">Mis turnos</div>` + a(`<div class="c"><div class="row"><div>Martes 21 de octubre · 9:00<small>Lubricentro El Rápido</small></div><span class="tag ok">Confirmado</span></div><div class="mu" style="font:500 20px Barlow;margin-top:8px">Cambio de aceite · ${plate}</div></div>`)
       + a(`<div class="c row"><div>Agregar a Google Calendar</div><span class="tag soon">+</span></div>`)

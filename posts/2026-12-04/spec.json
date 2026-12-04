@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-04",
+  "theme": "turnos",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "kicker": "Pasa todos los diciembres",
+      "title": "“¿Para antes\ndel 24? *Imposible*”",
+      "say": "¿Para antes del veinticuatro? Imposible, estoy lleno."
+    },
+    {
+      "type": "list",
+      "dur": 5.4,
+      "mark": "x",
+      "kicker": "En diciembre",
+      "title": "Todos *a último momento*",
+      "items": [
+        {"t": "Talleres *llenos*"},
+        {"t": "El service *para el 23*"},
+        {"t": "Salís de viaje *sin hacerlo*"}
+      ],
+      "say": "En diciembre los talleres se llenan, todos dejan el service para último momento, y muchos salen de viaje sin hacerlo."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Mirá hoy *qué le toca*",
+      "sub": "Según los km y el tiempo.",
+      "screen": {
+        "kind": "mantenimiento",
+        "items": [
+          ["Aceite y filtros", "le toca ahora", 100, "bad"],
+          ["Alineación y balanceo", "en 900 km", 90, "soon"],
+          ["Rotar cubiertas", "en 3.500 km", 60, "ok"],
+          ["Correa de distribución", "en 23.000 km", 40, "ok"]
+        ]
+      },
+      "say": "Con Libreta ves hoy qué le toca a tu auto, según los kilómetros y el tiempo."
+    },
+    {
+      "type": "phone",
+      "dur": 5,
+      "title": "Pedí el turno *ahora*",
+      "sub": "Desde la app, y a tu *Google Calendar*.",
+      "screen": {
+        "kind": "turno",
+        "items": [
+          ["Martes 15 de diciembre · 8:30", "Lubricentro El Rápido", "ok", "Confirmado", "Cambio de aceite y filtros · AB 123 CD"],
+          ["Jueves 17 de diciembre · 16:00", "Gomería Ruta 34", "soon", "Pedido", "Alineación y balanceo"]
+        ]
+      },
+      "say": "Pedile el turno al taller desde la app, y con un botón lo pasás a tu Google Calendar."
+    },
+    {
+      "type": "hook",
+      "dur": 4,
+      "title": "Llegás a las fiestas\n*con todo hecho*",
+      "sub": "Y el trabajo queda en tu historial.",
+      "say": "Así llegás a las fiestas con el auto listo, y el trabajo queda cargado en tu historial."
+    },
+    {
+      "type": "cta",
+      "dur": 4.4,
+      "title": "No lo dejes\n*para el 23*",
+      "pill": "Gratis, sin tarjeta",
+      "say": "Este año, no lo dejes para el veintitrés. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
