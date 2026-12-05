@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-05",
+  "theme": "mantenimiento-predictivo",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Si casi no lo usás, *no le toca service*", "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "x", "kicker": "Falso", "title": "El tiempo *también gasta*", "items": [
+      { "t": "Aceite y líquidos envejecen", "d": "Aunque el auto esté guardado" },
+      { "t": "Va por km o por tiempo", "d": "Lo que llegue primero, según el manual" },
+      { "t": "Las gomas se resecan", "d": "Aunque les quede dibujo" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?", "title": "Si no hace ruido, *está todo bien*", "sub": "V o F." },
+    { "type": "list", "mark": "x", "kicker": "Falso", "title": "Lo que se gasta *sin avisar*", "items": [
+      { "t": "Filtros", "d": "De aire, de aceite, de combustible" },
+      { "t": "Alineación", "d": "Te come las cubiertas de a poco" },
+      { "t": "Correa de distribución", "d": "No avisa: se corta" } ] },
+    { "type": "phone", "title": "Libreta te dice\n*qué le toca*", "sub": "Según los km y el tiempo de cada trabajo cargado. Datos de ejemplo.", "screen": { "kind": "mantenimiento", "items": [
+      ["Aceite y filtros", "pasó 1 año", 100, "bad"],
+      ["Alineación y balanceo", "en 2.300 km", 78, "soon"],
+      ["Rotar cubiertas", "en 4.100 km", 55, "ok"],
+      ["Correa de distribución", "en 23.000 km", 40, "ok"] ] } },
+    { "type": "list", "mark": "check", "kicker": "Así funciona", "title": "Sin *acordarte de nada*", "items": [
+      { "t": "Tu mecánico carga el trabajo", "d": "Con fecha y km, por patente" },
+      { "t": "Libreta calcula lo próximo", "d": "Por km y por tiempo" },
+      { "t": "Lo ves en tu celular", "d": "Antes de que sea un problema" } ] },
+    { "type": "cta", "title": "Que el auto\n*no te sorprenda*", "sub": "Mirá qué le toca según los km y el tiempo." }
+  ]
+}

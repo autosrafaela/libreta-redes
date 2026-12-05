@@ -670,5 +670,19 @@
   ],
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-1302948503114201608",
   "notes": "Reel (posteo #48 de la rotación) con voz en off, ángulo dueño (ajuste del 30/11) con gancho de temporada y frase dicha como primera escena: en diciembre los talleres se llenan → ves qué le toca según km y tiempo, pedís el turno desde la app y lo pasás a Google Calendar. 6 escenas / 28,3 s. Se agregó a la plantilla la pantalla 'turno' con items (fechas de diciembre) para no mostrar fechas viejas. Viernes: Metricool da 19 h como franja de la tarde (1769), igual que los viernes anteriores → 19:12. Programado OK en las 3 redes (id 454068298) a las 19:12."
+ },
+ {
+  "id": "2026-12-05",
+  "theme": "mantenimiento-predictivo",
+  "format": "carousel",
+  "hook": "¿Verdadero o falso? Si casi no lo usás, no le toca service",
+  "scheduled_at": "2026-12-05T19:12:00-03:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "planner_url": "",
+  "notes": "Carrusel (posteo #49 de la rotación), V o F con creencias populares en láminas 1 y 3 (ajuste del 30/11): el tiempo también gasta (km o tiempo, lo que llegue primero) y lo que se gasta sin avisar (filtros, alineación, correa) → Libreta dice qué le toca según km y tiempo. 7 láminas. Sábado: Metricool da 19 h como la mejor de la tarde (1825) → 19:12."
  }
 ]
