@@ -673,5 +673,19 @@
   ],
   "lugar": "En la oficina, con una carpeta de transferencia en la mano (o al lado de un auto)",
   "hora_sugerida": "13:00"
+ },
+ {
+  "fecha": "2026-12-05",
+  "tema": "historial-al-vender",
+  "gancho": "¿Sabés cuál es la pregunta que más escucho cuando vienen a la oficina a transferir un auto?",
+  "guion": "¿Sabés cuál es la pregunta que más escucho cuando vienen a la oficina a transferir un auto? \"¿Y los services, se los hiciste?\" Y la respuesta casi siempre es la misma: \"Todos, eh. Al día.\" ¿Papeles? Ninguno. El que compra no le cree al vendedor, y lo entiendo. Por eso hice Libreta: cada trabajo lo carga el taller con tu patente, con fecha y kilómetros, y nadie lo puede borrar. El día que vendés, le mandás el historial al comprador con un link, y la charla cambia. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "“¿Y los services, se los hiciste?” 🚗\nLa pregunta que más escucho en cada transferencia.\nCon Libreta no tenés que decir “confiá en mí”: le mandás el historial con un link ✅\n👉 Entrá gratis a libretaapp.com (link en la bio)\n#Rafaela #Santafe #Autos #Usados #Transferencia #Libreta",
+  "pantalla": [
+   "¿Y los services?",
+   "Historial con un link",
+   "libretaapp.com"
+  ],
+  "lugar": "En la oficina, del lado del escritorio donde se firman las transferencias",
+  "hora_sugerida": "13:00"
  }
 ]
