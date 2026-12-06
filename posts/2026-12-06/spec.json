@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-06",
+  "theme": "vencimientos",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "kicker": "Antes de las vacaciones",
+      "title": "“¿La licencia?\n*Creo que en marzo*”",
+      "say": "¿La licencia? Me vence en marzo… creo."
+    },
+    {
+      "type": "list",
+      "dur": 5.6,
+      "mark": "x",
+      "kicker": "Lo que pasa siempre",
+      "title": "Te enterás\n*cuando ya venció*",
+      "items": [
+        {
+          "t": "La VTV, *en plena ruta*"
+        },
+        {
+          "t": "El seguro, *sin renovar*"
+        },
+        {
+          "t": "El matafuegos, *sin carga*"
+        }
+      ],
+      "say": "Y te enterás cuando ya venció: la VTV en plena ruta, el seguro sin renovar, el matafuegos sin carga."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Todas las fechas\n*en un lugar*",
+      "sub": "VTV, seguro, patente, licencia, matafuegos.",
+      "screen": {
+        "kind": "vencimientos",
+        "items": [
+          [
+            "VTV",
+            "18/12/2026",
+            "soon",
+            "en 12 días"
+          ],
+          [
+            "Seguro",
+            "05/01/2027",
+            "soon",
+            "en 30 días"
+          ],
+          [
+            "Patente",
+            "10/01/2027",
+            "ok",
+            "al día"
+          ],
+          [
+            "Licencia",
+            "14/03/2027",
+            "ok",
+            "al día"
+          ],
+          [
+            "Matafuegos",
+            "20/12/2026",
+            "soon",
+            "en 14 días"
+          ]
+        ]
+      },
+      "say": "Con Libreta tenés todas las fechas en un solo lugar: VTV, seguro, patente, licencia y matafuegos."
+    },
+    {
+      "type": "phone",
+      "dur": 4.2,
+      "title": "Te avisa *antes*",
+      "sub": "Al celular y por email.",
+      "screen": {
+        "kind": "aviso",
+        "date": "domingo 6 de diciembre",
+        "items": [
+          [
+            "Tu VTV vence en 12 días",
+            "AB 123 CD · Sacá turno antes del 18/12"
+          ],
+          [
+            "El matafuegos vence en 14 días",
+            "AB 123 CD · Llevalo a recargar"
+          ],
+          [
+            "Tu seguro vence en 30 días",
+            "AB 123 CD · Renovalo antes del 05/01"
+          ]
+        ]
+      },
+      "say": "Y te avisa al celular y por email, antes de que venzan."
+    },
+    {
+      "type": "hook",
+      "dur": 3.6,
+      "title": "Salís a la ruta\n*con todo al día*",
+      "say": "Así salís a la ruta tranquilo, con todo al día."
+    },
+    {
+      "type": "cta",
+      "dur": 4,
+      "title": "Que no te agarre\n*en la ruta*",
+      "pill": "Gratis, sin tarjeta",
+      "say": "Que no te agarre en la ruta. Entrá gratis a libretaapp.com."
+    }
+  ]
+}

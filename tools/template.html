@@ -142,7 +142,7 @@ function screen(s){
   }
   if (k === 'aviso') {
     const n = s.items || [['Tu VTV vence en 7 días',`${plate} · Sacá turno antes del 12/11`],['Le toca el cambio de aceite',`${plate} · van ~10.000 km del último`],['Lubricentro El Rápido cargó un trabajo','Cambio de aceite y filtros · 87.450 km']];
-    return `<div class="lock"></div><div class="clock">9:41</div><div class="date">martes 21 de octubre</div><div style="height:40px"></div>`
+    return `<div class="lock"></div><div class="clock">9:41</div><div class="date">${esc(s.date || 'martes 21 de octubre')}</div><div style="height:40px"></div>`
       + n.map(i => a(`<div class="notif" style="position:relative"><img src="${LOGO}"><div style="flex:1"><div class="h"><span>LIBRETA</span><span>ahora</span></div><div class="t">${esc(i[0])}</div><div class="d">${esc(i[1])}</div></div></div>`)).join('');
   }
   if (k === 'captura') {
