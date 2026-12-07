@@ -41,3 +41,4 @@
 - clientes-recuperar — La app te muestra los clientes que no volvieron hace meses
 - directorio-talleres — Encontrá talleres verificados con opiniones de clientes reales (ángulo dueño)
 - aprobar-presupuesto — Para el dueño: te llega el presupuesto al celular y decidís antes de que toquen nada
+- bateria-calor — ¿V o F? "La batería solo se muere en invierno": el calor también la gasta; señales de que está floja; la fecha del cambio queda en Libreta (diciembre/enero)

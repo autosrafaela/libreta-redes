@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-07",
+  "theme": "bateria-calor",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "La batería *solo se muere en invierno*",
+      "sub": "Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "x",
+      "kicker": "Falso",
+      "title": "El calor *también la gasta*",
+      "items": [
+        {
+          "t": "El calor acelera el desgaste",
+          "d": "Por dentro, la batería trabaja más"
+        },
+        {
+          "t": "Al sol todo el día",
+          "d": "El auto en la calle, el capot que hierve"
+        },
+        {
+          "t": "En invierno se nota",
+          "d": "Pero muchas veces el daño viene del verano"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si arranca, *la batería está bien*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "x",
+      "kicker": "Falso",
+      "title": "Avisa, *pero bajito*",
+      "items": [
+        {
+          "t": "Arranca más lento",
+          "d": "Le cuesta un toque más que antes"
+        },
+        {
+          "t": "Las luces bajan",
+          "d": "Al arrancar o con el motor en ralentí"
+        },
+        {
+          "t": "Bornes sulfatados",
+          "d": "Ese polvillo blanco o verdoso"
+        },
+        {
+          "t": "Ya tiene sus años",
+          "d": "¿Te acordás cuándo la cambiaste?"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "¿Cuándo cambiaste\n*la batería*?",
+      "sub": "Si la cargó el electricista, está en Libreta. Datos de ejemplo.",
+      "screen": {
+        "kind": "historial",
+        "items": [
+          [
+            "02/11/2026",
+            "Electricidad Sur",
+            "Cambio de batería",
+            "87.300 km"
+          ],
+          [
+            "14/09/2026",
+            "Lubricentro El Rápido",
+            "Cambio de aceite y filtros",
+            "86.900 km"
+          ],
+          [
+            "02/06/2026",
+            "Gomería Ruta 34",
+            "Alineación y balanceo",
+            "81.200 km"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Así funciona",
+      "title": "La fecha *queda guardada*",
+      "items": [
+        {
+          "t": "El electricista carga el cambio",
+          "d": "Por patente, con fecha y km"
+        },
+        {
+          "t": "No se borra ni se edita",
+          "d": "Queda en el historial del auto"
+        },
+        {
+          "t": "La ves en tu celular",
+          "d": "Cuando la necesites, sin buscar tickets"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Que la batería\n*no te deje a pie*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
