@@ -715,5 +715,19 @@
     ],
     "lugar": "En la oficina, con una carpeta de papeles en la mano",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-08",
+    "tema": "comprar-usado",
+    "gancho": "¿Cobraste el aguinaldo y estás por comprar un usado? Esperá un segundo.",
+    "guion": "¿Cobraste el aguinaldo y estás por comprar un usado? Esperá un segundo. Soy mandatario del automotor y te digo lo que veo siempre: la gente revisa los papeles, que está perfecto, pero del auto en sí sabe lo que le cuenta el vendedor. \"Los services se los hice todos\", te dice. ¿Y cómo lo sabés? Pedile el historial en Libreta: los trabajos los cargan los talleres, no se pueden borrar y los kilómetros solo van para adelante. Si no tiene, preguntá por qué. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Estás por comprar un usado? 🚗\nLos papeles los revisás. ¿Y los services?\nPedile el historial en Libreta: lo cargan los talleres y no se puede borrar ✅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Usados #ComprarUsado #Libreta",
+    "pantalla": [
+      "¿Y los services?",
+      "Pedí el historial",
+      "libretaapp.com"
+    ],
+    "lugar": "En la oficina de la gestoría, o al lado de un auto usado en la calle",
+    "hora_sugerida": "13:00"
   }
 ]
