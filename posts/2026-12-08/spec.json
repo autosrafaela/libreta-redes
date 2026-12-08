@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-08",
+  "theme": "estado-orden",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.8,
+      "kicker": "Para talleres",
+      "title": "“¿Y, *ya está*?”",
+      "say": "¿Y, ya está mi auto?"
+    },
+    {
+      "type": "list",
+      "dur": 5.4,
+      "mark": "x",
+      "kicker": "Un día cualquiera",
+      "title": "La misma pregunta,\n*tres veces*",
+      "items": [
+        { "t": "Una llamada *a la mañana*" },
+        { "t": "Un audio *a la siesta*" },
+        { "t": "Y a la tarde *pasa a ver*" }
+      ],
+      "say": "Te llama a la mañana, te manda un audio a la siesta y a la tarde pasa a ver cómo va."
+    },
+    {
+      "type": "phone",
+      "dur": 5.0,
+      "title": "Cada orden\n*con su estado*",
+      "sub": "Datos de ejemplo.",
+      "screen": { "kind": "captura", "src": "posts/2026-12-08/captura-estados.png", "top": 0 },
+      "say": "Con Libreta, cada orden tiene su estado: recibido, presupuesto, en trabajo, listo."
+    },
+    {
+      "type": "phone",
+      "dur": 5.0,
+      "title": "El cliente\n*lo ve solo*",
+      "sub": "Le llega el link por WhatsApp.",
+      "screen": { "kind": "captura", "src": "posts/2026-12-08/captura-listo.png", "top": 0 },
+      "say": "Le mandás el link por WhatsApp y el cliente ve en qué está su auto, y cuándo lo puede pasar a buscar."
+    },
+    {
+      "type": "quote",
+      "dur": 3.4,
+      "text": "Menos teléfono,\n*más trabajo*.",
+      "say": "Menos teléfono, más trabajo."
+    },
+    {
+      "type": "cta",
+      "dur": 3.8,
+      "title": "Que el cliente\n*se entere solo*",
+      "pill": "Gratis para talleres",
+      "say": "Gratis para talleres. Entrá a libretaapp.com."
+    }
+  ]
+}
