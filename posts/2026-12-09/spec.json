@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-09",
+  "theme": "frenos",
+  "format": "image",
+  "slides": [
+    {
+      "type": "list",
+      "kicker": "¿Verdadero o falso?",
+      "title": "“Si frena, está bien”:\n*falso*",
+      "mark": "num",
+      "items": [
+        {"t": "Chilla o raspa al frenar", "d": "Las pastillas pueden estar al límite"},
+        {"t": "El pedal se hunde más que antes", "d": "Hacelo revisar antes de la ruta"},
+        {"t": "Vibra el volante al frenar", "d": "Puede ser un disco gastado"},
+        {"t": "Cuando lo arregles, que quede en *Libreta*", "d": "El taller lo carga por patente, con los km"}
+      ]
+    }
+  ]
+}
