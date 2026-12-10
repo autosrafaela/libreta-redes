@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-10",
+  "theme": "kit-ruta",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si nunca lo usaste, *el matafuegos sirve*",
+      "sub": "Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Falso",
+      "title": "La carga *también vence*",
+      "items": [
+        {
+          "t": "Tiene fecha",
+          "d": "Fijate en la etiqueta cuándo vence la carga"
+        },
+        {
+          "t": "Se recarga aunque no lo uses",
+          "d": "Que esté lleno no quiere decir que esté al día"
+        },
+        {
+          "t": "Mirá el manómetro",
+          "d": "La aguja tiene que estar en verde"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Para la ruta, *con los papeles alcanza*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Revisá *lo que llevás*",
+      "items": [
+        {
+          "t": "Matafuegos",
+          "d": "Con la carga al día y bien sujeto"
+        },
+        {
+          "t": "Las dos balizas",
+          "d": "Una sola no cuenta"
+        },
+        {
+          "t": "Botiquín",
+          "d": "Con algo adentro, no la caja vacía"
+        },
+        {
+          "t": "Chaleco reflectivo",
+          "d": "A mano, no en el fondo del baúl"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "Libreta te avisa\n*antes*",
+      "sub": "Al celular y por email. Datos de ejemplo.",
+      "screen": {
+        "kind": "aviso",
+        "date": "jueves 10 de diciembre",
+        "items": [
+          [
+            "La carga del matafuegos vence en 15 días",
+            "AB 123 CD · Antes de salir a la ruta"
+          ],
+          [
+            "Tu seguro vence en 20 días",
+            "AB 123 CD · Revisá la renovación"
+          ],
+          [
+            "Checklist para la ruta",
+            "Balizas, botiquín, chaleco: ¿está todo?"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Así funciona",
+      "title": "Todo *en el celular*",
+      "items": [
+        {
+          "t": "Avisos de vencimientos",
+          "d": "VTV, seguro, patente, licencia y matafuegos"
+        },
+        {
+          "t": "Checklist del equipamiento",
+          "d": "Balizas, botiquín, chaleco"
+        },
+        {
+          "t": "Gratis y sin tarjeta",
+          "d": "Para dueños de autos y motos"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Salí a la ruta\n*con todo en regla*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
