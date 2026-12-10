@@ -743,5 +743,19 @@
     ],
     "lugar": "En la puerta de un taller amigo o al lado de un auto con el capó abierto",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-10",
+    "tema": "km-reales",
+    "gancho": "Cuando alguien viene a transferir un usado, siempre me hace la misma pregunta: ¿los kilómetros serán reales?",
+    "guion": "Cuando alguien viene a transferir un usado, siempre me hace la misma pregunta: ¿los kilómetros serán reales? Y la verdad, mirando el tablero no lo sabés. Soy mandatario del automotor acá en Rafaela, y pasa mucho que el auto tiene pocos kilómetros… pero ningún papel que lo muestre. En Libreta, cada vez que el mecánico o el lubricentro carga un trabajo, anota los kilómetros. Y ahí los kilómetros solo van para adelante: nadie los puede bajar ni borrar. Entonces, antes de comprar, mirás la historia del auto y ves si cierra. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Los km del usado que vas a comprar son reales? 🤔\nEl tablero no te lo dice todo 🚗\nEn Libreta, cada trabajo queda cargado con los km, y los km solo van para adelante ✅\nAntes de comprar, mirá la historia del auto 🔧\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Usados #Mandatario #Libreta",
+    "pantalla": [
+      "¿Los km son reales?",
+      "Solo van para adelante",
+      "libretaapp.com"
+    ],
+    "lugar": "En la oficina, con un auto usado atrás o mostrando el tablero de un auto",
+    "hora_sugerida": "13:00"
   }
 ]
