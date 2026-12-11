@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-11",
+  "theme": "tu-mecanico",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.8,
+      "kicker": "¿Te pasó?",
+      "title": "“¿El papel del service? *Ni idea*”",
+      "say": "¿El papel del último service? Ni idea dónde quedó."
+    },
+    {
+      "type": "list",
+      "dur": 5.2,
+      "mark": "x",
+      "kicker": "Dónde termina",
+      "title": "El famoso\n*papelito*",
+      "items": [
+        { "t": "En la *guantera*" },
+        { "t": "Lavado con el *pantalón*" },
+        { "t": "Abajo del *asiento*" }
+      ],
+      "say": "En la guantera, lavado con el pantalón o abajo del asiento. Y cuando lo necesitás, no aparece."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Que tu mecánico\n*lo cargue*",
+      "sub": "Por la patente de tu auto o moto.",
+      "screen": { "kind": "trabajo" },
+      "say": "Pedile a tu mecánico que cargue el trabajo en Libreta, con la patente de tu auto."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Queda\n*para siempre*",
+      "sub": "Con la fecha, los km y el taller.",
+      "screen": { "kind": "historial" },
+      "say": "Queda guardado con la fecha, los kilómetros y el taller que lo hizo. Y nadie lo puede borrar."
+    },
+    {
+      "type": "quote",
+      "dur": 3.2,
+      "text": "El papel se pierde.\n*Libreta, no*.",
+      "say": "El papel se pierde. Libreta, no."
+    },
+    {
+      "type": "cta",
+      "dur": 4.0,
+      "title": "Pedíselo\n*a tu mecánico*",
+      "pill": "Gratis para los dos",
+      "say": "Es gratis para vos y para tu taller. Entrá a libretaapp.com."
+    }
+  ]
+}
