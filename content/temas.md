@@ -23,6 +23,7 @@
 - es-gratis — "¿Cuál es la trampa?": gratis para dueños y talleres, sin tarjeta (el mensaje que más rindió)
 - sustos-halloween — Los sustos que te da el auto (VTV vencida, km, cuenta del taller, vender) y cómo evitarlos (fecha especial: 31/10)
 - frenos — ¿V o F? "Si frena, está bien": señales de frenos gastados (chilla, pedal que se hunde, vibra el volante); el arreglo queda en Libreta por patente con los km
+- calor-motor — ¿V o F? "Al radiador, con agua de la canilla alcanza" / "Si calienta, abrí la tapa": refrigerante y qué hacer si levanta temperatura; el arreglo queda en Libreta por patente (verano)
 - empezar-de-cero — Compraste un usado sin papeles del service: arrancá el historial hoy con el primer trabajo
 
 ## Profesionales (talleres, gomerías, lubricentros)

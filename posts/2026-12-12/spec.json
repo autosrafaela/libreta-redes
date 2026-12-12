@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-12",
+  "theme": "calor-motor",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Al radiador, *con agua de la canilla alcanza*",
+      "sub": "Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Falso",
+      "title": "Usá *refrigerante*",
+      "items": [
+        {
+          "t": "Aguanta más temperatura",
+          "d": "El agua sola hierve antes"
+        },
+        {
+          "t": "Cuida el motor por dentro",
+          "d": "Tiene aditivos contra el óxido"
+        },
+        {
+          "t": "Agua sola, solo de emergencia",
+          "d": "Y después, a cambiarlo"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si calienta, *abrí la tapa del radiador*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Primero, *que enfríe*",
+      "items": [
+        {
+          "t": "En caliente, nunca",
+          "d": "El líquido sale con presión y quema"
+        },
+        {
+          "t": "Pará y apagá el motor",
+          "d": "Si la aguja de temperatura sube"
+        },
+        {
+          "t": "Esperá que se enfríe",
+          "d": "Recién ahí revisá el nivel"
+        },
+        {
+          "t": "Mirá abajo del auto",
+          "d": "Un charco de color es una pérdida"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "El arreglo queda\n*en la patente*",
+      "sub": "Lo carga tu mecánico. Datos de ejemplo.",
+      "screen": {
+        "kind": "historial",
+        "plate": "AB 123 CD",
+        "items": [
+          [
+            "10/12/2026",
+            "Taller Don Pepe",
+            "Cambio de refrigerante",
+            "84.200 km"
+          ],
+          [
+            "10/12/2026",
+            "Taller Don Pepe",
+            "Manguera del radiador",
+            "84.200 km"
+          ],
+          [
+            "14/09/2026",
+            "Lubricentro El Rápido",
+            "Cambio de aceite y filtros",
+            "80.100 km"
+          ]
+        ],
+        "km": "84.200 km"
+      }
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Así funciona",
+      "title": "Todo *en el celular*",
+      "items": [
+        {
+          "t": "Historial por patente",
+          "d": "Fecha, km y taller de cada trabajo"
+        },
+        {
+          "t": "No se borra ni se edita",
+          "d": "Lo carga el profesional"
+        },
+        {
+          "t": "Gratis y sin tarjeta",
+          "d": "Para dueños de autos y motos"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Que el calor\n*no te deje a pie*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
