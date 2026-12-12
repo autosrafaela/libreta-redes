@@ -772,5 +772,19 @@
     ],
     "lugar": "Al lado del auto, en la puerta de un taller o en la oficina mostrando el celular",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-12",
+    "tema": "estado-orden",
+    "gancho": "¿Cuántas veces llamaste al taller para preguntar si ya estaba el auto?",
+    "guion": "¿Cuántas veces llamaste al taller para preguntar si ya estaba el auto? Pasa mucho: lo dejás a la mañana, a la tarde llamás, no atienden, y te quedás sin saber si lo vas a tener para el fin de semana. Si tu taller usa Libreta, no tenés que llamar más. Desde el celular ves en qué está tu auto: recibido, presupuesto, en trabajo, listo. Y cuando está listo, te llega el aviso. Pedile a tu mecánico que lo use, que para él también es gratis. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Ya está el auto? 📞 ¿Y ahora? 📞 ¿Y ahora? 😅\nSi tu taller usa Libreta, ves en el celular en qué está tu auto: recibido, presupuesto, en trabajo, listo ✅\nSin llamar diez veces 🔧\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Taller #Mecanica #Libreta",
+    "pantalla": [
+      "¿Ya está el auto?",
+      "En trabajo → Listo",
+      "libretaapp.com"
+    ],
+    "lugar": "En la puerta de un taller o al lado del auto, con el celular en la mano",
+    "hora_sugerida": "13:00"
   }
 ]
