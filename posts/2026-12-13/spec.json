@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-13",
+  "theme": "valor-reventa",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.8,
+      "kicker": "Dos usados iguales",
+      "title": "“¿Cuál *comprás*?”",
+      "say": "Dos autos iguales, mismo precio. ¿Cuál comprás?"
+    },
+    {
+      "type": "list",
+      "dur": 5.4,
+      "mark": "num",
+      "kicker": "Mismo año, mismo precio",
+      "title": "Uno te dice…\nel otro te *muestra*",
+      "items": [
+        { "t": "“Confiá, está *impecable*”", "d": "Ni un papel del service" },
+        { "t": "Te manda el *historial* con un link", "d": "Cada trabajo con fecha y km" }
+      ],
+      "say": "Uno te dice: confiá, está impecable. El otro te manda el historial completo con un link."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Lo carga\n*cada taller*",
+      "sub": "Por la patente, con fecha y km.",
+      "screen": { "kind": "historial" },
+      "say": "Con Libreta, cada taller carga lo que le hace a tu auto, por la patente."
+    },
+    {
+      "type": "plate",
+      "dur": 4.6,
+      "plate": "AB 123 CD",
+      "kicker": "Nadie lo puede tocar",
+      "title": "No se borra.\nLos km *solo suben*.",
+      "say": "No se borra ni se edita, y los kilómetros solo van para adelante."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Vendés con\n*un link*",
+      "sub": "Y el historial pasa al nuevo dueño.",
+      "screen": { "kind": "informe" },
+      "say": "Cuando vendés, le mandás el informe al comprador, y el historial pasa al nuevo dueño."
+    },
+    {
+      "type": "quote",
+      "dur": 3.2,
+      "text": "El que compra\nle cree *al historial*.",
+      "say": "Porque el que compra, le cree al historial."
+    },
+    {
+      "type": "cta",
+      "dur": 4.0,
+      "title": "Empezá hoy\nel *historial*",
+      "pill": "Gratis, sin tarjeta",
+      "say": "Empezá hoy, es gratis. Entrá a libretaapp.com."
+    }
+  ]
+}
