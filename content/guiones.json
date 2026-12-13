@@ -786,5 +786,19 @@
     ],
     "lugar": "En la puerta de un taller o al lado del auto, con el celular en la mano",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-13",
+    "tema": "moto",
+    "gancho": "¿Tenés moto? Esto también es para vos.",
+    "guion": "¿Tenés moto? Esto también es para vos. Pasa mucho cuando hacemos la transferencia de una moto: de los services, ni un papel. Y el que compra se queda con la duda. Con Libreta, cada vez que llevás la moto al mecánico o a la gomería, ellos cargan el trabajo por la patente, con la fecha y los kilómetros. Y eso no se borra. Además, la app te avisa cuándo te toca el aceite, la VTV o el seguro. Y el día que la vendas, el historial pasa al nuevo dueño. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Tenés moto? 🏍️ Libreta también es para vos.\nTu mecánico carga cada trabajo por la patente, con fecha y km, y no se borra ✅\nTe avisa el aceite, la VTV y el seguro 📅\nY cuando la vendés, el historial pasa al nuevo dueño.\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Motos #Moto #VTV #Libreta",
+    "pantalla": [
+      "¿Tenés moto?",
+      "Historial por patente",
+      "libretaapp.com"
+    ],
+    "lugar": "Al lado de una moto, en la vereda de la oficina o en una gomería",
+    "hora_sugerida": "20:30"
   }
 ]
