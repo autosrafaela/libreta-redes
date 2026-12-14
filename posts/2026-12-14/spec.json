@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-14",
+  "theme": "aire-acondicionado",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?",
+      "title": "Si el aire no enfría, *con cargarle gas alcanza*",
+      "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "num", "kicker": "Falso", "title": "Si falta gas, *se escapó*",
+      "items": [
+        { "t": "El gas no se gasta", "d": "Circula siempre por el mismo circuito" },
+        { "t": "Si falta, hay una pérdida", "d": "Primero hay que encontrarla" },
+        { "t": "Cargar sin arreglar", "d": "Es plata que se vuelve a ir" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?",
+      "title": "El aire *se usa solo en verano*",
+      "sub": "V o F." },
+    { "type": "list", "mark": "check", "kicker": "Falso", "title": "Prendelo *todo el año*",
+      "items": [
+        { "t": "Unos minutos cada tanto", "d": "También en invierno" },
+        { "t": "Así el sistema no se reseca", "d": "Y las gomas no se cuartean" },
+        { "t": "¿Sale olor feo?", "d": "Revisá el filtro de habitáculo" },
+        { "t": "Antes de la ruta", "d": "Que lo revise un técnico" } ] },
+    { "type": "phone", "title": "El arreglo queda\n*en la patente*",
+      "sub": "Lo carga tu taller. Datos de ejemplo.",
+      "screen": { "kind": "historial", "plate": "AB 123 CD", "km": "62.400 km",
+        "items": [
+          ["11/12/2026", "Taller Don Pepe", "Reparación pérdida aire acond.", "62.400 km"],
+          ["11/12/2026", "Taller Don Pepe", "Filtro de habitáculo", "62.400 km"],
+          ["02/10/2026", "Lubricentro El Rápido", "Cambio de aceite y filtros", "59.800 km"] ] } },
+    { "type": "list", "mark": "check", "kicker": "Así funciona", "title": "Todo *en el celular*",
+      "items": [
+        { "t": "Historial por patente", "d": "Fecha, km y taller de cada trabajo" },
+        { "t": "No se borra ni se edita", "d": "Lo carga el profesional" },
+        { "t": "Gratis y sin tarjeta", "d": "Para dueños de autos y motos" } ] },
+    { "type": "cta", "title": "Que el calor\n*te agarre fresco*", "sub": "Tu historial de mantenimiento, por patente." }
+  ]
+}
