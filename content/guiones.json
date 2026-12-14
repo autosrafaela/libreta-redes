@@ -800,5 +800,19 @@
     ],
     "lugar": "Al lado de una moto, en la vereda de la oficina o en una gomería",
     "hora_sugerida": "20:30"
+  },
+  {
+    "fecha": "2026-12-14",
+    "tema": "es-gratis",
+    "gancho": "“Maxi, si Libreta es gratis, ¿cuál es la trampa?”",
+    "guion": "“Maxi, si Libreta es gratis, ¿cuál es la trampa?” Me lo preguntan seguido. Y no hay trampa. Es gratis para vos y para tu taller, y no te pide tarjeta. Vos ponés la patente de tu auto o de tu moto. Tu mecánico carga cada trabajo, con la fecha y los kilómetros, y eso no se borra. La app te avisa antes de que te venza la VTV o el seguro. Y el día que lo vendés, le mandás el historial al comprador con un link. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Cuál es la trampa? 🤔 Ninguna.\nLibreta es gratis para vos y para tu taller, y no te pide tarjeta ✅\nTu mecánico carga cada trabajo por patente, con fecha y km 🔧\nY te avisa antes de que venza la VTV o el seguro 📅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Motos #Libreta #Gratis",
+    "pantalla": [
+      "¿Cuál es la trampa?",
+      "GRATIS · sin tarjeta",
+      "libretaapp.com"
+    ],
+    "lugar": "En la oficina, mirando a cámara, con el celular en la mano. Una sola toma de 30 s; si te trabás, arrancá de nuevo desde 'Me lo preguntan seguido'.",
+    "hora_sugerida": "13:00"
   }
 ]
