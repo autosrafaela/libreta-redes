@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-15",
+  "theme": "empezar-de-cero",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 2.8,
+      "kicker": "Compré un usado",
+      "title": "Dos llaves.\n*Cero papeles.*",
+      "say": "Compré un usado. Me dieron dos llaves y ni un papel del service."
+    },
+    {
+      "type": "list",
+      "dur": 4.6,
+      "mark": "x",
+      "kicker": "¿Cuándo se lo hicieron?",
+      "title": "*Ni idea*",
+      "items": [
+        { "t": "El *aceite*" },
+        { "t": "La *correa*" },
+        { "t": "Los *frenos*" }
+      ],
+      "say": "¿Cuándo le cambiaron el aceite? ¿Y la correa? ¿Y los frenos? Ni idea."
+    },
+    {
+      "type": "quote",
+      "dur": 3.4,
+      "text": "“Los services,\n*todos hechos*”",
+      "say": "Tiene todos los services hechos, me dijeron. Bueno, ¿y dónde están?"
+    },
+    {
+      "type": "plate",
+      "dur": 4.4,
+      "plate": "AB 123 CD",
+      "kicker": "Lo de antes, no lo sabés",
+      "title": "La historia\n*empieza hoy*",
+      "say": "Lo de antes no lo vas a saber. Pero la historia de tu auto puede empezar hoy, con la patente."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Que tu mecánico\n*lo cargue*",
+      "sub": "Con fecha y km. No se borra.",
+      "screen": { "kind": "trabajo" },
+      "say": "Llevalo a tu mecánico y pedile que cargue el trabajo en Libreta. Queda con la fecha y los kilómetros."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Y sabés\n*qué le toca*",
+      "sub": "Según los km y el tiempo.",
+      "screen": { "kind": "mantenimiento" },
+      "say": "Y desde ahí, la app te dice qué le toca y cuándo."
+    },
+    {
+      "type": "cta",
+      "dur": 4.0,
+      "title": "Arrancá\n*el historial* hoy",
+      "pill": "Gratis, sin tarjeta",
+      "say": "Es gratis. Entrá a libretaapp.com."
+    }
+  ]
+}

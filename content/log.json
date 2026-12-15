@@ -810,5 +810,19 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=1280048933119937968",
     "notes": "Carrusel (posteo #58 de la rotación), V/F con dos creencias sobre el auto en sí (ajuste del 7/12, confirmado en el resumen del 14/12: los 3 carruseles V/F de la semana pasaron las 180 vistas en IG) y gancho de temporada (calor): si falta gas hay una pérdida; prender el aire todo el año; filtro de habitáculo; el arreglo queda en Libreta por patente. Tema nuevo aire-acondicionado (agregado a temas.md). Lunes: Metricool marca 21 h como pico (1851) y el lunes 21:13 fue el mejor carrusel de la semana → 21:12. Programado OK en las 3 redes (id 467635708) a las 21:12."
+  },
+  {
+    "id": "2026-12-15",
+    "theme": "empezar-de-cero",
+    "format": "reel",
+    "hook": "Dos llaves. Cero papeles.",
+    "scheduled_at": "2026-12-15T21:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "planner_url": "",
+    "notes": "Reel (posteo #59 de la rotación) con voz en off, ángulo dueño (ajuste del 14/12: situación cotidiana con un objeto —las llaves—, en primera persona, y la app recién en la segunda mitad): compré un usado, dos llaves y ni un papel del service → el historial empieza hoy, lo carga el mecánico, y la app dice qué le toca. 7 escenas / 31,7 s. empezar-de-cero: último uso 14/11 (31 días). Martes: Metricool marca 21 h como la mejor (1955) → 21:12. Hoy había además un Short programado solo en YouTube (tanda 15 al 20/12, resubida de reels anteriores): no es el posteo diario de IG/FB/TikTok, así que no se salteó. OJO TikTok: en las fechas revisadas (18/10 al 5/11 y 1 al 14/12) TODOS los carruseles e imágenes dieron error 400 en TikTok después de programarse; los reels salen bien. Hipótesis sin confirmar: título de foto de más de 90 caracteres. Probar con título de 90 o menos en la próxima imagen/carrusel y revisar al día siguiente el estado en getScheduledPosts."
   }
 ]
