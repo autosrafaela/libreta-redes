@@ -814,5 +814,19 @@
     ],
     "lugar": "En la oficina, mirando a cámara, con el celular en la mano. Una sola toma de 30 s; si te trabás, arrancá de nuevo desde 'Me lo preguntan seguido'.",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tema": "papeles-en-orden",
+    "gancho": "Abrí la guantera de tu auto y fijate qué fecha tiene el papel del seguro.",
+    "guion": "Abrí la guantera de tu auto y fijate qué fecha tiene el papel del seguro. Pasa mucho: es el del año pasado. Y abajo está el de la VTV, que tampoco sabés cuándo vence. Soy mandatario del automotor, vivo entre papeles, y te digo: nadie se acuerda de todas las fechas. Por eso en Libreta las cargás una sola vez: VTV, seguro, patente, licencia, matafuegos. Y te avisa al celular antes de que venzan. Hacelo hoy, antes de salir de vacaciones. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "Abrí la guantera y fijate la fecha del seguro 👀\n¿Es el de este año o el del año pasado? 😅\nEn Libreta cargás las fechas una sola vez: VTV, seguro, patente, licencia y matafuegos 📅\nY te avisa al celular antes de que venzan ✅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Motos #VTV #Seguro #Vacaciones #Libreta",
+    "pantalla": [
+      "Abrí la guantera",
+      "VTV · seguro · licencia",
+      "libretaapp.com"
+    ],
+    "lugar": "Sentado en el auto, del lado del acompañante: arrancá abriendo la guantera y sacando el papel del seguro. Una sola toma (no muestres de cerca los datos de la póliza).",
+    "hora_sugerida": "13:00"
   }
 ]
