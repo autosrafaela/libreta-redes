@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16",
+  "theme": "cubiertas",
+  "format": "image",
+  "slides": [
+    {
+      "type": "list",
+      "kicker": "¿Verdadero o falso?",
+      "title": "“Si tiene dibujo, la cubierta sirve”:\n*falso*",
+      "mark": "num",
+      "items": [
+        {"t": "Buscá *DOT* en el costado", "d": "4 números al final: 2319 = semana 23 de 2019"},
+        {"t": "¿Tiene grietas o un globo?", "d": "Que la vea el gomero antes de la ruta"},
+        {"t": "El auxilio también envejece", "d": "Aunque nunca lo hayas usado"},
+        {"t": "Cuando las cambies, que quede en *Libreta*", "d": "El gomero lo carga por patente, con los km"}
+      ]
+    }
+  ]
+}

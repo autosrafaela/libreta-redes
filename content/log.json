@@ -824,5 +824,19 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-8270914942851462405",
     "notes": "Reel (posteo #59 de la rotación) con voz en off, ángulo dueño (ajuste del 14/12: situación cotidiana con un objeto —las llaves—, en primera persona, y la app recién en la segunda mitad): compré un usado, dos llaves y ni un papel del service → el historial empieza hoy, lo carga el mecánico, y la app dice qué le toca. 7 escenas / 31,7 s. empezar-de-cero: último uso 14/11 (31 días). Martes: Metricool marca 21 h como la mejor (1955) → 21:12. Hoy había además un Short programado solo en YouTube (tanda 15 al 20/12, resubida de reels anteriores): no es el posteo diario de IG/FB/TikTok, así que no se salteó. OJO TikTok: en las fechas revisadas (18/10 al 5/11 y 1 al 14/12) TODOS los carruseles e imágenes dieron error 400 en TikTok después de programarse; los reels salen bien. Hipótesis sin confirmar: título de foto de más de 90 caracteres. Probar con título de 90 o menos en la próxima imagen/carrusel y revisar al día siguiente el estado en getScheduledPosts. Programado OK en las 3 redes (id 469405442) a las 21:12."
+  },
+  {
+    "id": "2026-12-16",
+    "theme": "cubiertas",
+    "format": "image",
+    "hook": "¿Verdadero o falso? “Si tiene dibujo, la cubierta sirve”",
+    "scheduled_at": "2026-12-16T21:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "planner_url": "",
+    "notes": "Imagen (posteo #60 de la rotación), V/F con un mito del auto en sí (ajuste del 14/12) y gancho de vacaciones: el dibujo no alcanza → fecha DOT, grietas o globos, el auxilio también envejece; el cambio queda en Libreta por patente con los km. cubiertas: último uso 21/11 (25 días). Miércoles: Metricool marca 21 h como la mejor (1884) → 21:12. Hoy hay además un Short programado solo en YouTube (19:12): no es el posteo diario de IG/FB/TikTok. "
   }
 ]
