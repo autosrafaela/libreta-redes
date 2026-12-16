@@ -828,5 +828,19 @@
     ],
     "lugar": "Sentado en el auto, del lado del acompañante: arrancá abriendo la guantera y sacando el papel del seguro. Una sola toma (no muestres de cerca los datos de la póliza).",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-16",
+    "tema": "aceite-cuando",
+    "gancho": "¿Viste la tarjetita que te dejan en el auto cuando cambiás el aceite?",
+    "guion": "¿Viste la tarjetita que te dejan en el auto cuando cambiás el aceite? Andá y fijate qué dice la tuya. Pasa mucho: está borrada, es de hace dos años, o directamente no está. Y ahí estás, por salir de vacaciones, sin saber si le toca o no. En Libreta, el lubricentro carga el cambio con tu patente, la fecha y los kilómetros. Eso no se borra ni se pierde. Y la app te avisa cuándo te toca el próximo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Qué dice la tarjetita del aceite de tu auto? 👀\n¿Borrada, vencida o perdida? 😅\nEn Libreta el lubricentro carga el cambio por patente, con fecha y km 🔧\nY la app te avisa cuándo te toca el próximo 📅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #Aceite #Lubricentro #Vacaciones #Libreta",
+    "pantalla": [
+      "¿Qué dice la tuya?",
+      "Fecha + km, por patente",
+      "libretaapp.com"
+    ],
+    "lugar": "En el auto o con el capó abierto, mostrando la tarjetita (o el lugar donde debería estar). Una sola toma.",
+    "hora_sugerida": "13:00"
   }
 ]
