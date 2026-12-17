@@ -842,5 +842,19 @@
     ],
     "lugar": "En el auto o con el capó abierto, mostrando la tarjetita (o el lugar donde debería estar). Una sola toma.",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-17",
+    "tema": "informe-comprador",
+    "gancho": "Publicaste el auto y te llega el mensaje: “¿tiene los services hechos?”. ¿Vos qué le contestás?",
+    "guion": "Publicaste el auto y te llega el mensaje: “¿tiene los services hechos?”. ¿Vos qué le contestás? Pasa mucho: le ponés “sí, todos”, y del otro lado no te creen. Y es lógico, no te conocen. Soy mandatario del automotor, y te digo: el que compra quiere ver, no que le cuenten. Con Libreta le mandás un link y ve cada trabajo que cargaron los talleres, con fecha y kilómetros. Y no se puede borrar ni editar. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "“¿Tiene los services hechos?” 📲\nSi contestás “sí, todos”, del otro lado no te creen 😅\nCon Libreta le mandás un link al comprador y ve cada trabajo que cargaron los talleres, con fecha y km ✅\nNo se borra ni se edita 🔒\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n#Rafaela #Santafe #Autos #AutosUsados #VentaDeAutos #Mandatario #Libreta",
+    "pantalla": [
+      "“¿Tiene los services?”",
+      "Un link y lo ve",
+      "libretaapp.com"
+    ],
+    "lugar": "En la oficina o apoyado en el auto, con el celular en la mano: arrancá leyendo el mensaje como si te acabara de llegar. Una sola toma.",
+    "hora_sugerida": "21:00"
   }
 ]
