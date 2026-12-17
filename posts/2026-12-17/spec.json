@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-17",
+  "theme": "luces",
+  "format": "carousel",
+  "slides": [
+    { "type": "hook", "kicker": "¿Verdadero o falso?",
+      "title": "De día, en la ruta, *las luces no hacen falta*",
+      "sub": "Contestá V o F antes de pasar." },
+    { "type": "list", "mark": "num", "kicker": "Falso", "title": "Luz baja, *también de día*",
+      "items": [
+        { "t": "Te ven desde más lejos", "d": "Clave cuando alguien va a pasar a otro" },
+        { "t": "En rutas nacionales es obligatorio", "d": "De día y de noche" },
+        { "t": "Fijate que anden las dos", "d": "Con una quemada, de noche parecés una moto" } ] },
+    { "type": "hook", "kicker": "¿Verdadero o falso?",
+      "title": "Óptica amarilla:\n*hay que cambiarla*",
+      "sub": "V o F." },
+    { "type": "list", "mark": "check", "kicker": "Falso", "title": "Muchas veces,\n*se pule*",
+      "items": [
+        { "t": "El plástico se pone opaco", "d": "Por el sol y los años" },
+        { "t": "Opaca, alumbra menos", "d": "Aunque la lámpara sea nueva" },
+        { "t": "¿Rajada o con agua adentro?", "d": "Ahí sí, que la vea un taller" },
+        { "t": "Pedí que regulen la altura", "d": "Ves mejor y no encandilás" } ] },
+    { "type": "list", "mark": "check", "kicker": "Antes de salir", "title": "Probalas *en 2 minutos*",
+      "items": [
+        { "t": "Baja y alta", "d": "De noche, contra una pared" },
+        { "t": "Freno", "d": "Que alguien mire desde atrás" },
+        { "t": "Giros y balizas", "d": "Los cuatro, adelante y atrás" },
+        { "t": "Marcha atrás y patente", "d": "Las que nadie mira" } ] },
+    { "type": "phone", "title": "El arreglo queda\n*en la patente*",
+      "sub": "Lo carga tu taller. Datos de ejemplo.",
+      "screen": { "kind": "historial", "plate": "AB 123 CD", "km": "71.300 km",
+        "items": [
+          ["15/12/2026", "Taller Don Pepe", "Pulido de ópticas", "71.300 km"],
+          ["15/12/2026", "Taller Don Pepe", "Cambio de lámpara y regulación", "71.300 km"],
+          ["20/09/2026", "Lubricentro El Rápido", "Cambio de aceite y filtros", "67.900 km"] ] } },
+    { "type": "cta", "title": "Que en la ruta\n*te vean*", "sub": "Tu historial de mantenimiento, por patente." }
+  ]
+}

@@ -25,6 +25,7 @@
 - frenos — ¿V o F? "Si frena, está bien": señales de frenos gastados (chilla, pedal que se hunde, vibra el volante); el arreglo queda en Libreta por patente con los km
 - calor-motor — ¿V o F? "Al radiador, con agua de la canilla alcanza" / "Si calienta, abrí la tapa": refrigerante y qué hacer si levanta temperatura; el arreglo queda en Libreta por patente (verano)
 - aire-acondicionado — ¿V o F? "Si no enfría, con cargarle gas alcanza" / "El aire se usa solo en verano": si falta gas hay una pérdida; prenderlo todo el año; filtro de habitáculo; el arreglo queda en Libreta por patente (verano)
+- luces — ¿V o F? "De día, en la ruta, las luces no hacen falta" / "Óptica amarilla: hay que cambiarla": luz baja también de día, pulido de ópticas, probarlas en 2 minutos; el arreglo queda en Libreta por patente (vacaciones)
 - empezar-de-cero — Compraste un usado sin papeles del service: arrancá el historial hoy con el primer trabajo
 
 ## Profesionales (talleres, gomerías, lubricentros)
