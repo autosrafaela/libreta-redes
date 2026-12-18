@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-18",
+  "theme": "a-quien-llamar",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.2,
+      "kicker": "Mi taller",
+      "title": "Un cuaderno.\n*Nunca lo abro.*",
+      "say": "En el taller tengo un cuaderno con todos los clientes. Nunca lo abro."
+    },
+    {
+      "type": "list",
+      "dur": 5.8,
+      "mark": "x",
+      "kicker": "Ahí anoto todo",
+      "title": "Pero *no me avisa*",
+      "items": [
+        {"t": "Quién cambió el *aceite*"},
+        {"t": "Con cuántos *km*"},
+        {"t": "Cuándo le *toca de nuevo*"}
+      ],
+      "say": "Anoto quién cambió el aceite y con cuántos kilómetros. Pero el cuaderno no me avisa cuándo le toca de nuevo."
+    },
+    {
+      "type": "quote",
+      "dur": 4.0,
+      "text": "“Uh, se me pasó\n*el service*”",
+      "say": "Y el cliente vuelve cuando ya se le pasó el service. O se va a otro lado."
+    },
+    {
+      "type": "phone",
+      "dur": 4.8,
+      "title": "Lo cargo\n*en segundos*",
+      "sub": "Por patente, con los km.",
+      "screen": { "kind": "trabajo" },
+      "say": "Ahora cargo cada trabajo en Libreta, por patente y con los kilómetros. Son segundos."
+    },
+    {
+      "type": "list",
+      "dur": 5.8,
+      "mark": "check",
+      "kicker": "Con Libreta",
+      "title": "La app me dice\n*a quién llamar*",
+      "items": [
+        {"t": "*AB 123 CD* · Gol Trend", "d": "Le toca el service"},
+        {"t": "*AE 321 KL* · Etios", "d": "Le toca cambiar los filtros"},
+        {"t": "*AF 654 MN* · Fiesta", "d": "Le toca rotar las cubiertas"}
+      ],
+      "say": "Y la app me dice a qué cliente le toca el próximo service. Antes de las vacaciones, lo llamo yo."
+    },
+    {
+      "type": "cta",
+      "dur": 4.4,
+      "title": "Que el cliente\n*vuelva a tu taller*",
+      "pill": "Gratis para talleres",
+      "say": "Es gratis para talleres. Entrá a libretaapp.com."
+    }
+  ]
+}
