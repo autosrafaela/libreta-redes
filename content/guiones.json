@@ -856,5 +856,19 @@
     ],
     "lugar": "En la oficina o apoyado en el auto, con el celular en la mano: arrancá leyendo el mensaje como si te acabara de llegar. Una sola toma.",
     "hora_sugerida": "21:00"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tema": "multa-vtv",
+    "gancho": "Antes de cargar el auto para las vacaciones, hacé una sola cosa: fijate cuándo te vence la VTV.",
+    "guion": "Antes de cargar el auto para las vacaciones, hacé una sola cosa: fijate cuándo te vence la VTV. Porque pasa mucho: revisás el aceite, las cubiertas, armás los bolsos… y en el primer control de la ruta te enterás de que la VTV venció hace dos meses. Y las vacaciones arrancan con una multa y un mal rato. En Libreta cargás la fecha de la VTV, del seguro y de la licencia, y la app te avisa al celular antes de que venzan. Salís tranquilo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "🚗 Antes de salir de vacaciones, fijate cuándo te vence la VTV.\n\nLibreta te avisa al celular antes de que venzan la VTV, el seguro y la licencia. Así no te enterás en el control de la ruta 📅\n\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #VTV #Vacaciones #Ruta #Autos #Libreta",
+    "en_pantalla": [
+      "VTV vencida",
+      "Control en la ruta",
+      "Te avisa antes"
+    ],
+    "lugar": "Adentro del auto, con el baúl abierto o los bolsos atrás (una sola toma)",
+    "hora_sugerida": "20:00"
   }
 ]
