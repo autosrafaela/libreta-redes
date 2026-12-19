@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-19",
+  "theme": "mitos",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Hay que calentar el motor *10 minutos*",
+      "sub": "Antes de salir. Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Falso",
+      "title": "Arrancá y\n*salí despacio*",
+      "items": [
+        {
+          "t": "Esperá unos segundos",
+          "d": "Que el aceite llegue a todo el motor"
+        },
+        {
+          "t": "Los primeros km, tranquilo",
+          "d": "Sin acelerar a fondo: se calienta parejo"
+        },
+        {
+          "t": "Parado tarda más",
+          "d": "Y gastás nafta sin moverte"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Con nafta premium, *todo auto anda mejor*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Cargá la que\n*pide el manual*",
+      "items": [
+        {
+          "t": "¿Pide súper?",
+          "d": "La premium no le suma potencia"
+        },
+        {
+          "t": "¿Pide premium?",
+          "d": "Ahí no le pongas súper"
+        },
+        {
+          "t": "¿No sabés cuál?",
+          "d": "Fijate el manual o la tapa del tanque"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Lo que sí sirve",
+      "title": "Lo que *de verdad* lo cuida",
+      "items": [
+        {
+          "t": "Service en fecha",
+          "d": "Por km o por tiempo, lo que llegue primero"
+        },
+        {
+          "t": "Aceite y agua",
+          "d": "Mirá los niveles una vez al mes, en frío"
+        },
+        {
+          "t": "Cubiertas bien infladas",
+          "d": "Gasta menos y frena mejor"
+        },
+        {
+          "t": "Filtro de aire limpio",
+          "d": "Más si andás por camino de tierra"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "El service queda\n*en la patente*",
+      "sub": "Lo carga tu taller. Datos de ejemplo.",
+      "screen": {
+        "kind": "historial",
+        "plate": "AB 123 CD",
+        "km": "58.200 km",
+        "items": [
+          [
+            "12/12/2026",
+            "Lubricentro El Rápido",
+            "Cambio de aceite y filtros",
+            "58.200 km"
+          ],
+          [
+            "12/12/2026",
+            "Lubricentro El Rápido",
+            "Filtro de aire",
+            "58.200 km"
+          ],
+          [
+            "03/07/2026",
+            "Taller Don Pepe",
+            "Alineación y balanceo",
+            "52.900 km"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Menos mitos,\n*más historial*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
