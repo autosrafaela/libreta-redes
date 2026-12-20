@@ -26,6 +26,7 @@
 - calor-motor — ¿V o F? "Al radiador, con agua de la canilla alcanza" / "Si calienta, abrí la tapa": refrigerante y qué hacer si levanta temperatura; el arreglo queda en Libreta por patente (verano)
 - aire-acondicionado — ¿V o F? "Si no enfría, con cargarle gas alcanza" / "El aire se usa solo en verano": si falta gas hay una pérdida; prenderlo todo el año; filtro de habitáculo; el arreglo queda en Libreta por patente (verano)
 - luces — ¿V o F? "De día, en la ruta, las luces no hacen falta" / "Óptica amarilla: hay que cambiarla": luz baja también de día, pulido de ópticas, probarlas en 2 minutos; el arreglo queda en Libreta por patente (vacaciones)
+- licencia — ¿Cuándo vence tu carnet? En los controles de la ruta te lo piden; Libreta te avisa antes de que venza la licencia (y seguro, VTV, patente). Vacaciones
 - empezar-de-cero — Compraste un usado sin papeles del service: arrancá el historial hoy con el primer trabajo
 
 ## Profesionales (talleres, gomerías, lubricentros)

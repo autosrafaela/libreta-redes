@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-20",
+  "theme": "licencia",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "kicker": "Control en la ruta",
+      "title": "Sacás el carnet…\n*¿vencido?*",
+      "say": "Control en la ruta. Sacás el carnet de la billetera… y está vencido."
+    },
+    {
+      "type": "quote",
+      "dur": 4.2,
+      "text": "“¿Cuándo vencía\n*el carnet*?”",
+      "say": "Pasa mucho. El carnet vive en la billetera y nadie se fija cuándo vence."
+    },
+    {
+      "type": "list",
+      "dur": 5.6,
+      "mark": "num",
+      "kicker": "En los controles",
+      "title": "Te *piden*",
+      "items": [
+        {"t": "*Licencia* de conducir"},
+        {"t": "*Cédula* del auto"},
+        {"t": "*Seguro* al día"},
+        {"t": "*VTV* vigente"}
+      ],
+      "say": "Y en los controles de la ruta te piden la licencia, la cédula, el seguro y la VTV."
+    },
+    {
+      "type": "phone",
+      "dur": 5.2,
+      "title": "Te avisa\n*antes*",
+      "screen": {
+        "kind": "aviso",
+        "date": "domingo 20 de diciembre",
+        "items": [
+          ["Tu licencia vence en 15 días", "Renovala antes del 04/01/2027"],
+          ["Tu seguro vence en 10 días", "AB 123 CD · Renovalo antes de viajar"],
+          ["Tu VTV vence en 30 días", "AB 123 CD · Sacá turno con tiempo"]
+        ]
+      },
+      "say": "Libreta te avisa al celular antes de que venza la licencia. Y también el seguro, la VTV y la patente."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Todo en\n*una pantalla*",
+      "screen": {
+        "kind": "vencimientos",
+        "items": [
+          ["Licencia", "04/01/2027", "soon", "en 15 días"],
+          ["Seguro", "30/12/2026", "soon", "en 10 días"],
+          ["VTV", "19/01/2027", "soon", "en 30 días"],
+          ["Patente", "10/02/2027", "ok", "al día"],
+          ["Matafuegos", "15/06/2027", "ok", "al día"]
+        ]
+      },
+      "say": "Ves todos tus vencimientos juntos, en una sola pantalla."
+    },
+    {
+      "type": "cta",
+      "dur": 4.4,
+      "title": "Que la ruta\n*no te frene*",
+      "pill": "Gratis · sin tarjeta",
+      "say": "Antes de viajar, fijate. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
