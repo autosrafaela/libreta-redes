@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-21",
+  "theme": "aceite-cuando",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si el aceite está *negro*, hay que cambiarlo",
+      "sub": "Antes de la ruta. Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Falso",
+      "title": "El color\n*no te dice todo*",
+      "items": [
+        { "t": "Se oscurece rápido", "d": "Es normal: junta la suciedad del motor" },
+        { "t": "Manda el manual", "d": "Cada tantos km o tantos meses" },
+        { "t": "Mirá también el nivel", "d": "Que no le falte antes de viajar" }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si el nivel está bien, *no hace falta cambiarlo*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Nivel bien\n*no es aceite nuevo*",
+      "items": [
+        { "t": "Con el uso se gasta", "d": "Pierde lo que protege al motor" },
+        { "t": "El tiempo también cuenta", "d": "Km o meses, lo que llegue primero" },
+        { "t": "Y el filtro, junto con el aceite", "d": "Lo común es cambiarlo en el mismo service" }
+      ]
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Antes de la ruta",
+      "title": "Mirá el aceite\n*en 1 minuto*",
+      "items": [
+        { "t": "Auto en plano y motor frío" },
+        { "t": "Sacá la varilla y limpiala" },
+        { "t": "Metela y sacala de nuevo", "d": "Tiene que estar entre mínimo y máximo" },
+        { "t": "¿Falta? Completá", "d": "Con el aceite que pide el manual" }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "La app te dice\n*cuándo toca*",
+      "sub": "Según los km y el tiempo. Datos de ejemplo.",
+      "screen": { "kind": "mantenimiento", "plate": "AB 123 CD" }
+    },
+    {
+      "type": "cta",
+      "title": "Que el aceite\n*no se te pase*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
