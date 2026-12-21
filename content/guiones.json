@@ -898,5 +898,19 @@
     ],
     "lugar": "En la oficina, en el escritorio con una carpeta de transferencia a mano (una sola toma)",
     "hora_sugerida": "20:00"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "kit-ruta",
+    "gancho": "Estos días todos salen a la ruta. Antes de cargar las valijas, abrí el baúl.",
+    "guion": "Estos días todos salen a la ruta. Antes de cargar las valijas, abrí el baúl. ¿Está el matafuegos? ¿Y te fijaste la fecha de la carga? ¿Las balizas, el chaleco, el botiquín? Pasa mucho que en el control te piden algo y quedó en el otro auto, o venció hace meses y nadie se dio cuenta. En Libreta tenés el checklist del equipamiento, y te avisa al celular antes de que venzan el matafuegos, la VTV, el seguro y la licencia. Dos minutos antes de salir, y viajás tranquilo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "Antes de cargar las valijas, abrí el baúl 🧳🚗\n\n¿Matafuegos con la carga al día? ¿Balizas, chaleco, botiquín?\nEn Libreta tenés el checklist del equipamiento ✅\nY te avisa antes de que venzan el matafuegos, la VTV, el seguro y la licencia 📅\n\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #Autos #Ruta #Vacaciones #Matafuegos #Libreta",
+    "en_pantalla": [
+      "Abrí el baúl",
+      "¿Matafuegos vencido?",
+      "Checklist en Libreta"
+    ],
+    "lugar": "Al lado del auto con el baúl abierto, mostrando el matafuegos y las balizas (una sola toma)",
+    "hora_sugerida": "12:30"
   }
 ]
