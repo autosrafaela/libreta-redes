@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-22",
+  "theme": "comprar-usado",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.2,
+      "kicker": "Lo viste en Marketplace",
+      "title": "“Único dueño,\n*impecable*”",
+      "say": "Lo viste en Marketplace. Único dueño, impecable, services al día."
+    },
+    {
+      "type": "quote",
+      "dur": 4.0,
+      "text": "“Los services\nse los hice *todos*”",
+      "by": "El vendedor",
+      "say": "El vendedor te jura que le hizo todos los services. ¿Y cómo sabés que es verdad?"
+    },
+    {
+      "type": "list",
+      "dur": 6.0,
+      "mark": "check",
+      "kicker": "Antes de señar",
+      "title": "Pedí *esto*",
+      "items": [
+        {"t": "*Informe* de dominio", "d": "Deudas y prendas"},
+        {"t": "Que lo vea *tu mecánico*"},
+        {"t": "*Papeles* y VTV al día"},
+        {"t": "El *historial* de services"}
+      ],
+      "say": "Antes de señar, pedí el informe de dominio, que lo vea tu mecánico, los papeles al día y el historial."
+    },
+    {
+      "type": "phone",
+      "dur": 5.0,
+      "title": "El historial,\n*en un link*",
+      "screen": {"kind": "informe"},
+      "say": "Si el auto tiene Libreta, el vendedor te manda el historial con un link. Lo cargaron los talleres, con fecha y kilómetros."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "No se borra.\n*No se edita.*",
+      "screen": {"kind": "historial"},
+      "say": "Esos trabajos no se pueden borrar ni editar, y los kilómetros solo van para adelante."
+    },
+    {
+      "type": "plate",
+      "dur": 3.6,
+      "plate": "AB 123 CD",
+      "kicker": "Si lo comprás",
+      "title": "El historial\n*pasa a vos*",
+      "say": "Y si lo comprás, el historial pasa a tu nombre."
+    },
+    {
+      "type": "cta",
+      "dur": 4.2,
+      "title": "Antes de señar,\n*pedí el link*",
+      "pill": "Gratis · sin tarjeta",
+      "say": "Antes de señar, pedí el link. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
