@@ -926,5 +926,19 @@
     ],
     "lugar": "En un taller o al lado del auto con el capó abierto (una sola toma)",
     "hora_sugerida": "12:30"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tema": "licencia",
+    "gancho": "¿Sabés cuándo te vence el carnet?",
+    "guion": "¿Sabés cuándo te vence el carnet? Te lo pregunto porque estos días todos salen a la ruta, y en los controles te lo piden. Pasa mucho acá en la oficina: alguien viene a hacer un trámite, le pido la licencia y está vencida hace meses, sin que se haya dado cuenta. En Libreta cargás la fecha una vez y te llega el aviso al celular antes de que venza. Lo mismo con la VTV, el seguro y la patente. Así salís tranquilo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "¿Sabés cuándo te vence el carnet? 🪪\nEstos días todos salen a la ruta y en los controles te lo piden 🚗\n\nEn Libreta cargás la fecha una vez y te avisa al celular antes de que venza 📅\nTambién la VTV, el seguro y la patente ✅\n\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #Autos #Licencia #VTV #Vacaciones #Libreta",
+    "en_pantalla": [
+      "¿Cuándo vence tu carnet?",
+      "Te avisa antes",
+      "VTV · seguro · patente"
+    ],
+    "lugar": "En la oficina, sacando el carnet de la billetera (una sola toma)",
+    "hora_sugerida": "12:30"
   }
 ]
