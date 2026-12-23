@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-23",
+  "theme": "amortiguadores",
+  "format": "image",
+  "slides": [
+    {
+      "type": "list",
+      "kicker": "Amortiguadores: ¿verdadero o falso?",
+      "title": "“Si no hace ruido, anda bien”:\n*falso*",
+      "mark": "num",
+      "items": [
+        {
+          "t": "Hacé la prueba en *10 segundos*",
+          "d": "Apretá una punta: tiene que subir y quedarse quieta"
+        },
+        {
+          "t": "¿Rebota después de un pozo?",
+          "d": "O se tumba mucho en las curvas: que lo revisen"
+        },
+        {
+          "t": "Gastado, *frena más largo*",
+          "d": "Y con el auto cargado para viajar se nota más"
+        },
+        {
+          "t": "Cuando los cambies, que quede en *Libreta*",
+          "d": "El mecánico lo carga por patente, con los km"
+        }
+      ]
+    }
+  ]
+}
