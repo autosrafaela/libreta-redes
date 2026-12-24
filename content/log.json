@@ -936,5 +936,19 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=5768070991068021979",
     "notes": "Imagen (posteo #67 de la rotación), V/F con un mito del auto en sí (ajuste del 21/12) y gancho de vacaciones: el amortiguador gastado no siempre hace ruido; prueba de apretar una punta, rebote después de un pozo, frena más largo con el auto cargado; el cambio queda en Libreta por patente con los km. Tema nuevo 'amortiguadores' (sumado a temas.md). Miércoles: Metricool marca 12 h (1837) y el bloque nocturno de 21 h (1910); se mantiene 21:12 (ajuste del 21/12). Programado OK en las 3 redes (id 482327516) a las 21:12."
+  },
+  {
+    "id": "2026-12-24",
+    "theme": "auto-cargado",
+    "format": "carousel",
+    "hook": "¿Verdadero o falso? Con el auto cargado, las cubiertas van igual",
+    "scheduled_at": "2026-12-24T12:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok"
+    ],
+    "planner_url": "",
+    "notes": "Carrusel (posteo #68 de la rotación), V/F con dos mitos del auto en sí atados a la semana (ajuste del 21/12): con carga va otra presión (manual, en frío, auxilio) y el auto frena más largo (distancia, lo pesado abajo, nada suelto); checklist de 5 minutos y vencimientos en el celular. Tema nuevo 'auto-cargado' (sumado a temas.md). Nochebuena: se programa a las 12:12 (Metricool marca 12 h como pico del jueves, 1814) en lugar de 21:12, porque a la noche es la cena y el consejo sirve antes de viajar a las fiestas."
   }
 ]

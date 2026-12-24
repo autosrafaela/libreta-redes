@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-24",
+  "theme": "auto-cargado",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Con el auto *cargado*, las cubiertas van igual",
+      "sub": "Antes de viajar a las fiestas. Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Falso",
+      "title": "Con carga,\n*mirá la presión*",
+      "items": [
+        {
+          "t": "Hay una presión para carga completa",
+          "d": "Figura en el manual del auto"
+        },
+        {
+          "t": "Medila en frío",
+          "d": "Antes de salir, no después de andar"
+        },
+        {
+          "t": "No te olvides del auxilio",
+          "d": "Que también tenga aire"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Cargado,\nel auto *frena igual*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Con peso,\n*frena más largo*",
+      "items": [
+        {
+          "t": "Dejá más distancia",
+          "d": "Con el de adelante, sobre todo en la ruta"
+        },
+        {
+          "t": "Lo pesado, abajo",
+          "d": "En el baúl, contra el asiento de atrás"
+        },
+        {
+          "t": "Nada suelto adentro",
+          "d": "En una frenada, todo sale para adelante"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "mark": "num",
+      "kicker": "Antes de salir",
+      "title": "Revisá esto\n*en 5 minutos*",
+      "items": [
+        {
+          "t": "Presión con el auto cargado"
+        },
+        {
+          "t": "Luces que no apunten al cielo",
+          "d": "Si tu auto tiene regulador de altura, usalo"
+        },
+        {
+          "t": "Papeles al día",
+          "d": "VTV, seguro y licencia"
+        },
+        {
+          "t": "Matafuegos y balizas",
+          "d": "A mano, no abajo de las valijas"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "Los vencimientos,\n*en el celular*",
+      "sub": "Te avisa antes. Datos de ejemplo.",
+      "screen": {
+        "kind": "vencimientos",
+        "plate": "AB 123 CD",
+        "items": [
+          [
+            "VTV",
+            "21/01/2027",
+            "soon",
+            "en 28 días"
+          ],
+          [
+            "Licencia",
+            "08/01/2027",
+            "soon",
+            "en 15 días"
+          ],
+          [
+            "Seguro",
+            "03/02/2027",
+            "ok",
+            "al día"
+          ],
+          [
+            "Matafuegos",
+            "15/03/2027",
+            "ok",
+            "al día"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Felices fiestas\ny *buen viaje*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}
