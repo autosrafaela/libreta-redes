@@ -940,5 +940,19 @@
     ],
     "lugar": "En la oficina, sacando el carnet de la billetera (una sola toma)",
     "hora_sugerida": "12:30"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tema": "transferir-historial",
+    "gancho": "Cuando hago una transferencia, el auto cambia de dueño. ¿Y los services?",
+    "guion": "Cuando hago una transferencia, el auto cambia de dueño. ¿Y los services? Esos casi nunca pasan. Pasa mucho que el que vende se queda con la carpeta, o nunca tuvo nada anotado, y el que compra arranca de cero, sin saber qué se le hizo al auto. En Libreta eso no pasa: el historial está por patente, lo cargan los talleres, y cuando vendés se lo transferís al nuevo dueño. Él sigue sumando trabajos y vos vendés con todo en regla. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+    "caption": "El auto cambia de dueño… ¿y los services? 🚗\nCasi siempre se quedan en una carpeta o se pierden 📂\n\nEn Libreta el historial está por patente, lo cargan los talleres 🔧\ny cuando vendés pasa al nuevo dueño ✅\n\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #Autos #Usados #Transferencia #Mandatario #Libreta",
+    "en_pantalla": [
+      "¿Y los services?",
+      "Historial por patente",
+      "Pasa al nuevo dueño"
+    ],
+    "lugar": "En la oficina, con una carpeta de papeles del auto en la mano (una sola toma)",
+    "hora_sugerida": "17:30"
   }
 ]
