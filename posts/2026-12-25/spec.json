@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-25",
+  "theme": "es-gratis",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "kicker": "Hoy es Navidad",
+      "title": "Un regalo\n*que no cuesta nada*",
+      "say": "Hoy es Navidad. Te traigo un regalo para tu auto que no cuesta nada."
+    },
+    {
+      "type": "quote",
+      "dur": 4.4,
+      "text": "“¿Gratis?\n¿Cuál es *la trampa*?”",
+      "say": "¿Gratis? ¿Y cuál es la trampa? Es gratis de verdad, para dueños y para talleres, sin tarjeta."
+    },
+    {
+      "type": "list",
+      "dur": 6.4,
+      "mark": "check",
+      "kicker": "Sin pagar nada",
+      "title": "Qué *tenés*",
+      "items": [
+        {"t": "*Historial* por patente"},
+        {"t": "*Avisos* de VTV y seguro"},
+        {"t": "Qué le toca *según los km*"},
+        {"t": "*Informe* para vender"}
+      ],
+      "say": "Tenés el historial por patente, avisos antes de que venzan la VTV o el seguro, qué le toca según los kilómetros, y un informe para cuando lo vendas."
+    },
+    {
+      "type": "phone",
+      "dur": 4.6,
+      "title": "Lo carga\n*tu mecánico*",
+      "screen": {"kind": "historial"},
+      "say": "Los trabajos los carga tu mecánico, y no se pueden borrar ni editar."
+    },
+    {
+      "type": "phone",
+      "dur": 4.4,
+      "title": "Te avisa\n*antes*",
+      "screen": {
+        "kind": "vencimientos",
+        "items": [
+          ["Seguro", "05/01/2027", "soon", "en 11 días"],
+          ["VTV", "24/01/2027", "soon", "en 30 días"],
+          ["Licencia", "18/03/2027", "ok", "al día"],
+          ["Patente", "10/02/2027", "ok", "al día"],
+          ["Matafuegos", "15/06/2027", "ok", "al día"]
+        ]
+      },
+      "say": "Y te avisa al celular antes de cada vencimiento."
+    },
+    {
+      "type": "plate",
+      "dur": 3.6,
+      "plate": "AB 123 CD",
+      "kicker": "Auto o moto",
+      "title": "Empezá con\n*tu patente*",
+      "say": "Sirve para autos y para motos. Empezás con tu patente."
+    },
+    {
+      "type": "cta",
+      "dur": 4.2,
+      "title": "¿La trampa?\n*No hay*",
+      "pill": "Gratis · sin tarjeta",
+      "say": "¿La trampa? No hay. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
