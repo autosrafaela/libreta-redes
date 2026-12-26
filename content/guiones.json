@@ -968,5 +968,19 @@
   ],
   "lugar": "En la oficina, con la cédula y el comprobante de VTV en la mano (una sola toma)",
   "hora_sugerida": "14:00"
+ },
+ {
+  "fecha": "2026-12-26",
+  "tema": "comprar-usado",
+  "gancho": "En enero muchos aprovechan para cambiar el auto. Antes de señar un usado, escuchá esto.",
+  "guion": "En enero muchos aprovechan para cambiar el auto. Antes de señar un usado, escuchá esto. Primero: papeles en orden. Título, cédula, y que no deba patente. Segundo: que lo revise tu mecánico, no el del vendedor. Y tercero: preguntá por los services. Pasa mucho que te dicen \"siempre se lo hice en la concesionaria\"… pero no hay un solo papel. Con Libreta, los trabajos los cargan los talleres por patente, no se pueden borrar y los kilómetros solo van para adelante. Si el auto tiene historial, el vendedor te lo manda con un link. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "¿Vas a comprar un usado en enero? 🚗\nAntes de señar, pedí estas 3 cosas:\n1️⃣ Papeles en orden\n2️⃣ Que lo revise TU mecánico\n3️⃣ El historial de services 🔧\n\nEn Libreta los trabajos los cargan los talleres por patente y no se borran ✅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #Autos #Usados #Mandatario #Transferencia #Libreta",
+  "en_pantalla": [
+   "Antes de señar",
+   "3 cosas",
+   "Historial por patente"
+  ],
+  "lugar": "En la oficina o al lado de un auto usado, contando con los dedos (1, 2, 3); una sola toma",
+  "hora_sugerida": "18:30"
  }
 ]
