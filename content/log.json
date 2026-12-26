@@ -964,5 +964,19 @@
   ],
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-541428167776842222",
   "notes": "Reel (posteo #69 de la rotación) con voz en off, ángulo dueño con gancho de Navidad: '¿gratis? ¿cuál es la trampa?' → qué tenés sin pagar (historial por patente, avisos de VTV y seguro, qué le toca según km, informe para vender) → lo carga el mecánico, no se borra ni se edita → avisos de vencimientos → auto o moto, empezás con la patente → '¿La trampa? No hay'. 7 escenas / 34,2 s. es-gratis: último posteo 26/11 (29 días). Viernes de Navidad: Metricool marca 19 h como el pico del día (1829) → 19:12 (los reels pueden ir fuera de las 21 h según el ajuste del 21/12). Programado OK en las 3 redes (id 485508013) a las 19:12."
+ },
+ {
+  "id": "2026-12-26",
+  "theme": "auto-al-sol",
+  "format": "carousel",
+  "hook": "¿Verdadero o falso? Al sol y cerrado, el auto no se calienta tanto",
+  "scheduled_at": "2026-12-26T13:12:00-03:00",
+  "networks": [
+   "instagram",
+   "facebook",
+   "tiktok"
+  ],
+  "planner_url": "",
+  "notes": "Carrusel (posteo #70 de la rotación), V/F con dos mitos del auto en sí atados a la semana (ajuste del 21/12: calor): el auto cerrado al sol se calienta mucho más que afuera (nunca chicos ni mascotas, ni encendedores/aerosoles, ni el celular en el tablero) y el parasol sí sirve (tablero, volante y hebilla, sombra, ventanillas al subir); historial por patente. Tema nuevo 'auto-al-sol' (sumado a temas.md). Sábado: Metricool marca 13 h como pico del día (1796) → 13:12, en plena hora de calor."
  }
 ]

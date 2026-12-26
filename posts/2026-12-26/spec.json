@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-26",
+  "theme": "auto-al-sol",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Al sol y cerrado,\nel auto *no se calienta tanto*",
+      "sub": "Con este calor. Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "x",
+      "kicker": "Falso: nunca dejes adentro",
+      "title": "Adentro hace\n*mucho más calor*",
+      "items": [
+        {
+          "t": "Chicos ni mascotas",
+          "d": "Ni \"un minutito\" mientras hacés un mandado"
+        },
+        {
+          "t": "Encendedores ni aerosoles",
+          "d": "Con el calor, pueden reventar"
+        },
+        {
+          "t": "El celular en el tablero",
+          "d": "Al sol se recalienta"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "El *parasol*\nno sirve para nada",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Cuida el auto\n*y te cuida a vos*",
+      "items": [
+        {
+          "t": "El sol reseca el tablero",
+          "d": "Con los años, se agrieta y se decolora"
+        },
+        {
+          "t": "Volante y hebilla queman",
+          "d": "Ojo con los chicos al ponerles el cinturón"
+        },
+        {
+          "t": "Si podés, buscá sombra",
+          "d": "Y bajá las ventanillas un minuto al subir"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "Si algo se arregló,\n*que quede anotado*",
+      "sub": "Lo carga el taller, por patente. Datos de ejemplo.",
+      "screen": {
+        "kind": "historial",
+        "plate": "AB 123 CD"
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Este verano,\n*cuidá tu auto*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}

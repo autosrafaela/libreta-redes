@@ -29,6 +29,7 @@
 - licencia — ¿Cuándo vence tu carnet? En los controles de la ruta te lo piden; Libreta te avisa antes de que venza la licencia (y seguro, VTV, patente). Vacaciones
 - amortiguadores — ¿V o F? "Si no hace ruido, el amortiguador anda bien": prueba de apretar una punta, rebota después de un pozo, frena más largo con el auto cargado; el cambio queda en Libreta por patente con los km (vacaciones)
 - auto-cargado — ¿V o F? "Con el auto cargado, las cubiertas van igual" / "Cargado, frena igual": presión para carga completa (manual), medir en frío, frena más largo, lo pesado abajo, luces con regulador; vencimientos en el celular (fiestas/vacaciones)
+- auto-al-sol — ¿V o F? "Al sol y cerrado, el auto no se calienta tanto" / "El parasol no sirve para nada": nunca chicos ni mascotas adentro, ni encendedores ni aerosoles; el parasol cuida el tablero; historial por patente (verano)
 - empezar-de-cero — Compraste un usado sin papeles del service: arrancá el historial hoy con el primer trabajo
 
 ## Profesionales (talleres, gomerías, lubricentros)
