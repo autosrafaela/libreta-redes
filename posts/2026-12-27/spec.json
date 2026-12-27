@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-27",
+  "theme": "km-reales",
+  "format": "reel",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.2,
+      "kicker": "¿Comprás un usado?",
+      "title": "El tablero dice\n*60.000 km*",
+      "say": "El tablero dice sesenta mil kilómetros. ¿Le creés?"
+    },
+    {
+      "type": "quote",
+      "dur": 4.2,
+      "text": "“Lo usaba *solo*\n*para ir al centro*”",
+      "by": "Lo que siempre te dicen",
+      "say": "Lo usaba solo para ir al centro, te dicen. Pasa mucho."
+    },
+    {
+      "type": "phone",
+      "dur": 5.2,
+      "title": "El historial\n*dice otra cosa*",
+      "screen": {
+        "kind": "historial",
+        "vehicle": "Volkswagen Gol Trend 2015",
+        "km": "Tablero: 60.000 km",
+        "items": [
+          [
+            "10/03/2025",
+            "Lubricentro El Rápido",
+            "Cambio de aceite y filtros",
+            "118.300 km"
+          ],
+          [
+            "22/08/2024",
+            "Gomería Ruta 34",
+            "Alineación y balanceo",
+            "109.750 km"
+          ],
+          [
+            "05/02/2024",
+            "Taller Don Pepe",
+            "Pastillas de freno",
+            "101.200 km"
+          ]
+        ]
+      },
+      "say": "Pero el historial dice otra cosa: el último service, el taller lo cargó con ciento dieciocho mil kilómetros."
+    },
+    {
+      "type": "list",
+      "dur": 6.4,
+      "mark": "check",
+      "kicker": "En Libreta",
+      "title": "Por qué *no se*\n*puede dibujar*",
+      "items": [
+        {
+          "t": "Lo carga *el taller*"
+        },
+        {
+          "t": "Con los *km* de ese día"
+        },
+        {
+          "t": "*No se borra* ni se edita"
+        },
+        {
+          "t": "Los km *solo suben*"
+        }
+      ],
+      "say": "En Libreta cada trabajo lo carga el taller, con los kilómetros de ese día. No se borra, no se edita, y los kilómetros solo van para adelante."
+    },
+    {
+      "type": "plate",
+      "dur": 4.0,
+      "plate": "AB 123 CD",
+      "kicker": "Antes de señar",
+      "title": "Pedí el historial\n*por patente*",
+      "say": "Antes de señar, pedile al vendedor el historial por patente. Te lo manda con un link."
+    },
+    {
+      "type": "cta",
+      "dur": 4.2,
+      "title": "No le creas al tablero.\n*Creele al historial*",
+      "pill": "Gratis · sin tarjeta",
+      "say": "No le creas al tablero, creele al historial. Entrá gratis a libretaapp.com."
+    }
+  ]
+}
