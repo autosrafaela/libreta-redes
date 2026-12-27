@@ -982,5 +982,19 @@
   ],
   "lugar": "En la oficina o al lado de un auto usado, contando con los dedos (1, 2, 3); una sola toma",
   "hora_sugerida": "18:30"
+ },
+ {
+  "fecha": "2026-12-27",
+  "tema": "vacaciones-ruta",
+  "gancho": "Esta semana media Rafaela sale a la ruta. ¿Le hiciste revisar el auto o salís con fe?",
+  "guion": "Esta semana media Rafaela sale a la ruta. ¿Le hiciste revisar el auto o salís con fe? Pasa mucho que uno se acuerda del aceite y se olvida de lo demás. Antes de cargar el baúl: frenos, cubiertas —el auxilio también—, luces, y que no pierda agua. Y los papeles: VTV, seguro y licencia al día. Con Libreta, lo que te hace el mecánico queda cargado por patente, con los kilómetros, y la app te avisa antes de que se venza la VTV o el seguro. Así salís tranquilo. Entrá gratis a libretaapp.com, el link está en mi perfil.",
+  "caption": "¿Salís a la ruta estas vacaciones? 🚗\nAntes de cargar el baúl:\n🔧 Frenos, cubiertas (¡y el auxilio!), luces y agua\n📅 VTV, seguro y licencia al día\n\nEn Libreta lo que te hace el mecánico queda cargado por patente, y la app te avisa antes de cada vencimiento ✅\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n#Rafaela #Santafe #Autos #Vacaciones #Ruta #VTV #Libreta",
+  "en_pantalla": [
+   "¿Salís con fe?",
+   "Frenos · cubiertas · luces",
+   "VTV y seguro al día"
+  ],
+  "lugar": "Al lado del auto con el baúl abierto (o cargando un bolso), una sola toma",
+  "hora_sugerida": "18:30"
  }
 ]
