@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-29",
+ "titulo": "El primer viaje en auto",
+ "voiceSpeed": 1.05,
+ "scenes": [
+  {
+   "id": "gancho",
+   "say": "El primer viaje largo en auto lo hizo una mujer. Y a escondidas del marido."
+  },
+  {
+   "id": "taller",
+   "say": "Alemania, 1888. Karl Benz había inventado el auto, pero la gente desconfiaba."
+  },
+  {
+   "id": "ruta",
+   "say": "Entonces Bertha, su esposa, subió a sus dos hijos y arrancó sin avisar. Más de cien kilómetros."
+  },
+  {
+   "id": "farmacia",
+   "say": "No había estaciones de servicio. Cargó combustible en una farmacia."
+  },
+  {
+   "id": "alfiler",
+   "say": "Se tapó el caño de la nafta. Lo destapó con el alfiler del sombrero."
+  },
+  {
+   "id": "liga",
+   "say": "Se peló un cable. Lo aisló con una liga."
+  },
+  {
+   "id": "zapatero",
+   "say": "Y cuando los frenos no daban más, un zapatero les clavó cuero. Nacían las cintas de freno."
+  },
+  {
+   "id": "llegada",
+   "say": "Llegó al anochecer, y le avisó al marido por telegrama. El auto servía."
+  },
+  {
+   "id": "cierre",
+   "say": "Ella tenía un alfiler. Vos tenés Libreta: lo que el taller le hace a tu auto queda guardado. Gratis, en libretaapp.com."
+  }
+ ],
+ "voz": 5,
+ "pronunciar": {
+  "1888": "mil ochocientos ochenta y ocho",
+  "Karl": "Carl",
+  "Benz": "Bents",
+  "Bertha": "Berta"
+ }
+}

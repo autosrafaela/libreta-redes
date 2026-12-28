@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;font-weight:900;src:url(../node_modules/@fontsource/archivo/files/archivo-latin-900-normal.woff2)}
+@font-face{font-family:Barlow;font-weight:600;src:url(../node_modules/@fontsource/barlow/files/barlow-latin-600-normal.woff2)}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2)}
+body{margin:0;background:#000}svg{display:block}</style><svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
+<div style="position:absolute;left:-999px"><b style="font:900 9px Archivo">a</b><b style="font:600 9px Barlow">a</b><b style="font:700 9px 'JetBrains Mono'">a</b></div>
+<script src="lib.js"></script><script>
+let TM,LOGO='';const $=document.getElementById('s'),mc=document.createElement('canvas').getContext('2d');
+const wid=(s,z)=>{mc.font=`900 ${z}px Archivo`;return mc.measureText(s).width};
+const LINEAS=['El historial de tu auto, por patente','Lo carga el taller y no se borra','Te avisa antes de que venza la VTV','Gratis: entrá a libretaapp.com'];
+// subtítulos: de a 1 a 3 palabras, la que suena va en ámbar
+function subs(sc,t){const g=[[]];for(const w of sc.words){const c=g[g.length-1];if(c.length&&(c.length>=3||c.map(q=>q.w).join(' ').length+w.w.length>15||/[.,:;?]$/.test(c[c.length-1].w)))g.push([w]);else c.push(w)}
+ for(let k=0;k<g.length-1;k++)while(g[k].length>1&&/^[a-záéíóú]{1,3}$/i.test(g[k][g[k].length-1].w))g[k+1].unshift(g[k].pop());
+ const i=g.findIndex((c,k)=>t<(g[k+1]?g[k+1][0].a:c[c.length-1].b+.35));if(i<0||t<0)return'';const c=g[i],ws=c.map(q=>q.w.replace(/[.,:;]$/,'').toUpperCase());
+ let z=92;const sp=()=>z*.27,tot=()=>ws.reduce((a,q)=>a+wid(q,z),0)+sp()*(ws.length-1);while(tot()>860)z-=4;let x=540-tot()/2,s='';
+ const p=.86+.14*clamp((t-c[0].a)/.09);ws.forEach((q,k)=>{const on=t>=c[k].a&&(k==ws.length-1||t<c[k+1].a);s+=T(x,0,q,z,on?'#ffb52e':'#fff',{a:'start',st:'#17110e',sw:20});x+=wid(q,z)+sp()});
+ return `<g transform="translate(540 1312) scale(${p}) translate(-540 0)">${s}</g>`}
+// zócalo tipo TV, por encima de los botones y textos de TikTok / Reels / Shorts
+function zocalo(t){const e=1,k=Math.floor(t/5)%LINEAS.length,u=t%5,a=t<5?1:clamp(u/.25),b=clamp((5-u)/.25),o=Math.min(a,b);
+ return G(lerp(-1100,0,e),0,{},P('M0,1350 H1080 V1500 H0 Z','#161a24',0)+P('M0,1350 H1080 V1357 H0 Z',AMB,0)+P('M0,1357 H190 L158,1500 H0 Z',AMB,0)+`<image href="${LOGO}" x="26" y="1374" width="110" height="110"/>`+T(212,1422,'LIBRETA',56,'#fff',{a:'start',ls:1})+`<g opacity="${o}">${T(212,1474,LINEAS[k],40,'#ffc766',{a:'start',w:600,ff:'Barlow'})}</g>`+
+  G(0,0,{},P('M556,1380 H950 L938,1428 H544 Z',RED,0)+T(747,1413,'HISTORIAS SOBRE RUEDAS',24,'#fff')))}
+function draw(t){let i=TM.scenes.findIndex(s=>t<s.start+s.dur);if(i<0)i=TM.scenes.length-1;const s=TM.scenes[i],l=t-s.start;
+ const w=q=>{const z=s.words.find(x=>x.w.startsWith(q));if(!z)throw Error('palabra '+q+' en '+s.id);return z.a};
+ let h=ESC[s.id](l,s.dur,w);
+ const wipe=(p)=>P(`M${-400+p*1900},0 h420 l-160,1920 h-420 Z`,AMB,0)+P(`M${-560+p*1900},0 h120 l-160,1920 h-120 Z`,INK,0);
+ const nx=TM.scenes[i+1];if(nx&&s.dur-l<.14)h+=wipe(.5-.5*(s.dur-l)/.14);if(i&&l<.14)h+=wipe(.5+.5*l/.14);
+ $.innerHTML=h+zocalo(t)+(s.id=='cierre'&&l>w('libretaapp')-.1?'':subs(s,l))}
+</script>

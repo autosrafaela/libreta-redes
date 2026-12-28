@@ -34,7 +34,47 @@ Mirar SIEMPRE las láminas (o 4–5 fotogramas del reel con ffmpeg) con la herra
 ## Preparar la sesión
 `sh tools/setup.sh` (instala dependencias). Generar con `node tools/render.mjs posts/<id>/spec.json`. La primera vez descarga la voz (~115 MB) sola.
 
-## Rotación de formatos
+## FORMATO DIARIO (desde el 29/12/2026): "Historias sobre ruedas"
+Pedido de Maxi: el posteo automático de cada día es una **historia animada con muñequitos, narrada**, y Libreta aparece como auspiciante. Reemplaza la rotación de más abajo
+(reel/carrusel/imagen), que queda solo como **plan B** si la historia no se puede terminar bien ese día.
+
+**Contenido**
+- Historias de vehículos, inventos, evoluciones, recomendaciones y soluciones para el auto. Temas en `content/temas.md` → "Historias sobre ruedas".
+- **Todo dato se verifica antes en al menos 2 fuentes confiables** (búsqueda web). Lo dudoso o discutido no va, o se dice "se cuenta que". Nada inventado. Anotar las fuentes en el log.
+- Duración 60–75 s (≈130–165 palabras). Si la historia cierra antes, mejor más corta. Tema grande = 2 partes en días seguidos.
+- Estructura: **gancho** (dato que sorprende en los primeros 3 s, sin presentación) → problema tras problema, algo nuevo en pantalla cada 4–5 s → remate →
+  **cierre que une la historia con Libreta** ("Ella tenía un alfiler. Vos tenés Libreta: …"; es lo que más le gusta a Maxi) → "Gratis, en libretaapp.com" → pregunta final en pantalla para comentar.
+- Rioplatense con voseo, frases cortas. Cuidar los tiempos verbales: hipótesis sobre el pasado = "¿Te hubieses animado…?", nunca "¿Te animabas…?".
+- En Libreta, solo afirmar lo que dice esta guía.
+
+**Imagen**: 1080×1920, 30 fps. El zócalo de Libreta va durante todo el video (lo pone `pagina.html`). Lo importante entre y=200 y y=1200; nada clave por debajo de y=1500 ni pegado al borde derecho (botones de TikTok/Shorts/Reels).
+Personajes propios: no dibujar personajes conocidos ni logos de marcas.
+
+**Cómo se hace** (`tools/historias/`, ejemplo completo en `posts/2026-12-29/`)
+1. `posts/<fecha>/guion.json`: `{id, titulo, voz: 5, voiceSpeed: 1.05, pronunciar: {"1888":"mil ochocientos…"}, scenes:[{id, say}]}`. Escribir en `pronunciar` los números y nombres extranjeros como suenan.
+   La voz es Supertonic 3, hablante 5 (masculina, elegida por Maxi): no cambiarla.
+2. `python3 tools/historias/voz.py posts/<fecha>` → `voz.wav` y `tiempos.json` (inicio de cada palabra).
+3. `posts/<fecha>/escenas.js`: `const ESC={<id de escena>(t,D,w){ return '<svg…>' }}`; `t` = segundos en la escena, `D` = duración, `w('palabra')` = momento en que se dice (así se sincroniza).
+   Usar `lib.js`: `person`, `head`, `benz`, `riders`, `wheel`, `house`, `sign` (cartel, ajusta el ancho solo), `burst`, `smoke`, `cloud`, `hills`, `cobbles`, `stars`, `limb`, y las curvas `seg`, `pop`, `lerp`.
+   Si hace falta un vehículo u objeto nuevo reutilizable, sumarlo a `lib.js`. Variar escenarios, colores y personajes entre historias.
+4. `posts/<fecha>/efectos.json`: `[{escena, palabra?, mas?, fx, vol}]`, con fx: pop, golpe, ding, chispa, bocina, corcho, telegrafo, motor.
+5. Revisar ANTES de renderizar: `node tools/historias/render.mjs posts/<fecha> --fotos 0.1,3,7,…` (2 cuadros por escena, quedan en `.tmp/`), mirarlos y corregir textos cortados, tapados o encimados.
+6. `sh tools/historias/hacer.sh posts/<fecha> <segundo de la portada>` → `reel.mp4` y `cover.jpg`. Mirar 5–6 cuadros del final.
+7. Publicar como Reel/Short/video en **instagram, facebook, tiktok y youtube** (ver "Publicar"). YouTube: `youtubeData {title (≤90 caracteres), type:"short", privacy:"public", madeForKids:false, category:"AUTOS_VEHICLES", tags}`.
+Texto: gancho, 2 líneas de historia, la pregunta final, `👉 … gratis en libretaapp.com`, 5–8 hashtags con #HistoriasSobreRuedas.
+
+## Revisión semanal de abandono (lunes)
+Objetivo: ver en qué momento se van y ajustar **solo si hace falta**. Se suma al resumen semanal y se registra en `content/aprendizajes.md`.
+- Datos: Instagram `IGRE30` (% que saltea en los primeros 3 s), `IGRE24` (segundos vistos en promedio), `IGRE23`, `IGRE11`, `IGRE21`, `IGRE12`; YouTube `YTVP06`, `YTVP08` (segundos promedio); Facebook `FBRE10`, `FBRE13`;
+  TikTok `TKPO07` (hoy `TKPO13` y `TKPO15` vienen vacíos: probar igual).
+- **No hay curva segundo a segundo**: el promedio de segundos vistos es una aproximación. Cruzarlo con `tiempos.json` para decir en qué escena cae. Si Maxi pasa capturas de la curva de retención, valen más que el promedio.
+- Usar solo videos con más de 48 h. Comparar contra la base de `content/aprendizajes.md` y contra las historias anteriores.
+- **Cuándo cambiar**: recién con 5 historias o más, y solo si el mismo problema se repite en al menos 3. Con pocos datos, escribir "sin cambios, falta información". Un solo cambio por semana, para saber qué funcionó.
+- Qué tocar: saltean antes de los 3 s → gancho, primer cuadro, portada. Se van entre 3 y 15 s → acortar la introducción, adelantar el primer problema. Se van en el medio → escenas más cortas. Se van en el cierre → cierre más breve. Promedio bajo en los largos y mejor en los cortos → bajar la duración.
+- La semana siguiente, decir si el cambio mejoró, empeoró o no se sabe; si empeoró, volver atrás. Escribir la regla nueva en "Reglas vigentes" de `content/aprendizajes.md`, que se lee en cada corrida.
+- Comparar también contra los carruseles viejos (190–544 vistas en IG) y avisarle a Maxi si las historias rinden claramente menos. No cambiar de formato, voz ni zócalo sin su OK.
+
+## Rotación de formatos (plan B)
 Seguir el ciclo por número de posteo (ver `content/log.json`): **reel, carrusel, reel, imagen, carrusel, reel, carrusel**.
 - **Reel** (1080×1920, 18–35 s, 5–8 escenas): SIEMPRE con voz en off. Cada escena lleva `say` (lo que dice la voz, 1 o 2 frases cortas);
   el texto en pantalla resume con palabras clave en `*ámbar*`. Primera escena = gancho en menos de 2 s. Última = CTA a libretaapp.com.

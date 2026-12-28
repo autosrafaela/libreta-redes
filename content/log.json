@@ -1006,5 +1006,20 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-4578360255770046920",
     "notes": "Carrusel (posteo #72 de la rotación), V/F con dos mitos del auto atados al clima de la semana (ajuste del 28/12: tormentas de verano): las balizas son para el auto detenido, andando van luces bajas (bajá la velocidad, si no ves pará fuera del camino) y las escobillas no se cambian recién cuando se rompen (el sol las reseca, franjas o chillido, líquido limpiaparabrisas en el sapito); mantenimiento según km y tiempo. Tema nuevo 'lluvia-verano' (sumado a temas.md). Lunes 21:12 según ajuste semanal. Programado OK en las 3 redes (id 489926911) a las 21:12."
+  },
+  {
+    "id": "2026-12-29",
+    "theme": "hist-bertha-benz",
+    "format": "historia",
+    "hook": "El primer viaje largo en auto lo hizo una mujer. Y a escondidas del marido.",
+    "scheduled_at": "2026-12-29T21:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok",
+      "youtube"
+    ],
+    "planner_url": "",
+    "notes": "Primera 'Historia sobre ruedas' (50,7 s), aprobada por Maxi. Fuentes: DPMA (oficina alemana de patentes), Mercedes-Benz Group, National Motor Museum."
   }
 ]

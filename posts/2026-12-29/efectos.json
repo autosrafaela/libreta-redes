@@ -1,0 +1,215 @@
+[
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "mujer"
+},
+{
+"escena": "gancho",
+"fx": "ding",
+"vol": 0.35,
+"palabra": "escondidas"
+},
+{
+"escena": "taller",
+"fx": "pop",
+"vol": 0.5,
+"mas": 0.1
+},
+{
+"escena": "taller",
+"fx": "motor",
+"vol": 0.5,
+"palabra": "inventado"
+},
+{
+"escena": "taller",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "desconfiaba",
+"mas": -0.2
+},
+{
+"escena": "taller",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "desconfiaba"
+},
+{
+"escena": "ruta",
+"fx": "motor",
+"vol": 0.5
+},
+{
+"escena": "ruta",
+"fx": "bocina",
+"vol": 0.45,
+"palabra": "arrancó"
+},
+{
+"escena": "ruta",
+"fx": "motor",
+"vol": 0.55,
+"palabra": "arrancó"
+},
+{
+"escena": "ruta",
+"fx": "ding",
+"vol": 0.4,
+"palabra": "kilómetros"
+},
+{
+"escena": "farmacia",
+"fx": "corcho",
+"vol": 0.5,
+"palabra": "Cargó"
+},
+{
+"escena": "farmacia",
+"fx": "ding",
+"vol": 0.45,
+"palabra": "farmacia"
+},
+{
+"escena": "alfiler",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "destapó"
+},
+{
+"escena": "alfiler",
+"fx": "corcho",
+"vol": 0.8,
+"palabra": "alfiler"
+},
+{
+"escena": "liga",
+"fx": "chispa",
+"vol": 0.5
+},
+{
+"escena": "liga",
+"fx": "chispa",
+"vol": 0.5,
+"palabra": "cable"
+},
+{
+"escena": "liga",
+"fx": "ding",
+"vol": 0.5,
+"palabra": "liga",
+"mas": 0.1
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"vol": 0.7,
+"palabra": "zapatero",
+"mas": 0.18
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"vol": 0.7,
+"palabra": "zapatero",
+"mas": 0.47
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"vol": 0.7,
+"palabra": "zapatero",
+"mas": 0.77
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"vol": 0.7,
+"palabra": "zapatero",
+"mas": 1.06
+},
+{
+"escena": "zapatero",
+"fx": "ding",
+"vol": 0.45,
+"palabra": "Nacían",
+"mas": 0.4
+},
+{
+"escena": "llegada",
+"fx": "motor",
+"vol": 0.45
+},
+{
+"escena": "llegada",
+"fx": "telegrafo",
+"vol": 0.35,
+"palabra": "telegrama",
+"mas": -0.5
+},
+{
+"escena": "llegada",
+"fx": "bocina",
+"vol": 0.35,
+"palabra": "servía",
+"mas": -0.3
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "alfiler"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Libreta"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "taller"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "hace"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "queda"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "queda",
+"mas": 0.3
+},
+{
+"escena": "cierre",
+"fx": "ding",
+"vol": 0.6,
+"palabra": "libretaapp"
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"palabra": "zapatero",
+"mas": 1.36,
+"vol": 0.7
+},
+{
+"escena": "zapatero",
+"fx": "golpe",
+"palabra": "zapatero",
+"mas": 1.65,
+"vol": 0.7
+}
+]

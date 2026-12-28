@@ -2,3 +2,8 @@ node_modules/
 tools/.page.html
 .frames/
 .voice/
+.tmp/
+voz.wav
+mezcla.wav
+video.mp4
+__pycache__/
