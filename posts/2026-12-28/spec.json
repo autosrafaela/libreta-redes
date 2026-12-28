@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-28",
+  "theme": "lluvia-verano",
+  "format": "carousel",
+  "slides": [
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Si llueve fuerte,\n*poné las balizas*",
+      "sub": "Tormentas de verano. Contestá V o F antes de pasar."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "Las balizas son\n*para el auto detenido*",
+      "items": [
+        {
+          "t": "Andando, luces bajas",
+          "d": "Las balizas confunden: no se ve si vas a doblar"
+        },
+        {
+          "t": "Bajá la velocidad",
+          "d": "Y dejá más distancia con el de adelante"
+        },
+        {
+          "t": "Si no ves nada, pará",
+          "d": "Fuera del camino, en un lugar seguro: ahí sí, balizas"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "¿Verdadero o falso?",
+      "title": "Escobillas: se cambian\n*cuando se rompen*",
+      "sub": "V o F."
+    },
+    {
+      "type": "list",
+      "mark": "check",
+      "kicker": "Falso",
+      "title": "El sol *las reseca*\naunque no llueva",
+      "items": [
+        {
+          "t": "Si dejan franjas o chillan",
+          "d": "Ya no limpian bien: toca cambiarlas"
+        },
+        {
+          "t": "Al sapito, agua sola no",
+          "d": "Con líquido limpiaparabrisas saca grasa y bichos"
+        },
+        {
+          "t": "Probalas antes de la tormenta",
+          "d": "No en el medio de la ruta"
+        }
+      ]
+    },
+    {
+      "type": "phone",
+      "title": "Lo que le toca a tu auto,\n*en el celular*",
+      "sub": "Según los km y el tiempo. Datos de ejemplo.",
+      "screen": {
+        "kind": "mantenimiento",
+        "plate": "AB 123 CD"
+      }
+    },
+    {
+      "type": "cta",
+      "title": "Con lluvia,\n*despacio y con luces*",
+      "sub": "Tu historial de mantenimiento, por patente."
+    }
+  ]
+}

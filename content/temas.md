@@ -30,6 +30,7 @@
 - amortiguadores — ¿V o F? "Si no hace ruido, el amortiguador anda bien": prueba de apretar una punta, rebota después de un pozo, frena más largo con el auto cargado; el cambio queda en Libreta por patente con los km (vacaciones)
 - auto-cargado — ¿V o F? "Con el auto cargado, las cubiertas van igual" / "Cargado, frena igual": presión para carga completa (manual), medir en frío, frena más largo, lo pesado abajo, luces con regulador; vencimientos en el celular (fiestas/vacaciones)
 - auto-al-sol — ¿V o F? "Al sol y cerrado, el auto no se calienta tanto" / "El parasol no sirve para nada": nunca chicos ni mascotas adentro, ni encendedores ni aerosoles; el parasol cuida el tablero; historial por patente (verano)
+- lluvia-verano — ¿V o F? "Si llueve fuerte, poné las balizas" / "Las escobillas se cambian cuando se rompen": andando van luces bajas (balizas solo detenido), bajar la velocidad, el sol reseca las escobillas, líquido limpiaparabrisas; mantenimiento en la app (verano/tormentas)
 - empezar-de-cero — Compraste un usado sin papeles del service: arrancá el historial hoy con el primer trabajo
 
 ## Profesionales (talleres, gomerías, lubricentros)
