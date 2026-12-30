@@ -57,7 +57,7 @@
 - hist-primer-auto — El primer auto del mundo: tres ruedas y una patente de 1886
 - hist-rueda-1 / hist-rueda-2 — La evolución de la rueda: de la madera al neumático, y del neumático a hoy
 - hist-carburador-inyeccion — Del carburador a la inyección
-- hist-cinturon — El cinturón de tres puntos y la patente que se compartió
+- hist-cinturon — El cinturón de tres puntos y la patente que se compartió (HECHA 30/12/2026)
 - hist-limpiaparabrisas — La mujer que inventó el limpiaparabrisas
 - hist-semaforo — Cómo nació el semáforo
 - hist-ford-t — La línea de montaje y el auto para todos
