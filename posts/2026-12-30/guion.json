@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-30",
+ "titulo": "El cinturón que se regaló",
+ "voz": 5,
+ "voiceSpeed": 1.05,
+ "pronunciar": {
+  "1959": "mil novecientos cincuenta y nueve",
+  "Volvo": "Volvo",
+  "Nils": "Nils",
+  "Bohlin": "Bulín"
+ },
+ "scenes": [
+  {"id": "gancho", "say": "Este invento salva vidas todos los días. Y la fábrica que lo creó, lo regaló."},
+  {"id": "antes", "say": "Hasta los años cincuenta, el cinturón era una sola correa, con la hebilla sobre la panza. En un choque fuerte, lastimaba por dentro."},
+  {"id": "avion", "say": "En Suecia, Volvo llamó a Nils Bohlin, un ingeniero que hacía asientos eyectables para aviones."},
+  {"id": "desafio", "say": "El desafío: que cuide el pecho y la cadera, y que se abroche con una sola mano."},
+  {"id": "idea", "say": "Tardó cerca de un año. Una correa cruzada, otra en la cadera, y un clic al costado."},
+  {"id": "salida", "say": "En 1959 salió en los autos de Suecia. Y muchos no se lo querían poner."},
+  {"id": "regalo", "say": "Pero la fábrica dejó libre la patente, para que cualquier marca lo usara. Por eso hoy lo tiene cualquier auto."},
+  {"id": "dato", "say": "Bien abrochado, baja casi a la mitad el riesgo de morir en un choque. Adelante y atrás."},
+  {"id": "cierre", "say": "Él inventó el clic que te cuida en el choque. Vos tenés Libreta, que te cuida antes: te avisa cuándo vence la VTV y el seguro, y guarda lo que el taller le hace a tu auto. Gratis, en libretaapp.com."}
+ ]
+}

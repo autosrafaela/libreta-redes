@@ -88,3 +88,25 @@ const hills=(y,c,off,a=60,l=520)=>{let d=`M-40,1920 L-40,${y}`;for(let x=-40;x<=
 const cobbles=(y,c1,c2,off=0)=>{let s=R(-20,y,1120,1000,0,c1);for(let r=0;r<11;r++)for(let i=-1;i<9;i++)s+=E(((i*150+(r%2)*75-off)%1350+1350)%1350-100,y+46+r*62,60,20,c2,0);return s+P(`M-20,${y} H1100`)};
 const stars=(t)=>{let s='';for(let i=0;i<34;i++)s+=C((i*197)%1080,(i*131)%800+20,2.5+2*Math.abs(Math.sin(t*2+i)),'#fff4cf',0);return s};
 const cobblesDark=()=>R(-20,1200,1120,900,0,'#15181f',0)+P('M-20,1200 H1100','none',6,'#3a404d');
+// auto redondeado de los años 50 (genérico, sin marca); origen = piso en el centro. d = distancia recorrida (gira las ruedas)
+// o: {c: color, shake, riders: svg dibujado dentro de las ventanillas (coordenadas del auto), id: único por escena}
+function auto50(d,t,o={}){const c=o.c||'#5f8a6b',j=(o.shake??1)*Math.sin(t*30)*1.5,id=o.id||'a50';
+ const wl=(x)=>{const a=d/62;return E(x,-66,74,40,'#1c1714',0)+C(x,-62,60,INK,0)+C(x,-62,34,'#f4f4f4',5)+C(x,-62,18,'#c9ccd1',5)+P(`M${x},-62 l${Math.cos(a)*30},${Math.sin(a)*30} M${x},-62 l${Math.cos(a+2.1)*30},${Math.sin(a+2.1)*30} M${x},-62 l${Math.cos(a+4.2)*30},${Math.sin(a+4.2)*30}`,'none',5)};
+ const win='M-180,-172 C-150,-232 -100,-244 -14,-244 L-14,-172 Z M6,-244 C84,-244 132,-222 164,-172 L6,-172 Z';
+ return G(0,j,{},
+  P('M-310,-90 C-318,-148 -280,-166 -210,-170 C-170,-250 -100,-266 0,-266 C96,-266 150,-236 192,-172 C272,-166 312,-146 306,-90 C306,-72 292,-66 272,-66 L-290,-66 C-306,-66 -312,-76 -310,-90 Z',c),
+  `<clipPath id="${id}"><path d="${win}"/></clipPath>`,P(win,'#bfe3e6',0),`<g clip-path="url(#${id})">${o.riders||''}</g>`,P(win,'none',7),
+  P('M-296,-118 H298','none',6,'#eef3f5'),R(284,-104,36,40,12,'#dfe6ea',6),R(-334,-104,36,40,12,'#dfe6ea',6),C(290,-140,16,'#ffe39a',6),R(-306,-150,20,30,6,RED,5),P('M-14,-172 V-84 M20,-140 h34','none',6))
+  +wl(-180)+wl(186)}
+// persona sentada de perfil, mira a la derecha; origen = cadera sobre el asiento
+// o: como head() + {c, pants, lean (grados), hand:[x,y], lap: 0..1 (cinturón de cadera), diag: 0..1 (banda cruzada), buckle: 1}
+function seated(o,t){const c=o.c||TEAL,pa=o.pants||'#4b4a5a',hd=o.hand||[150,-92],BG='#8d8f94';
+ let s=limb('M0,-6 L150,-6',pa,46)+limb('M150,-6 L172,150',pa,40)+P('M150,170 L150,146 L226,146 Q240,158 240,170 Z',INK,4);
+ let u=P('M-58,10 C-74,-60 -64,-176 -42,-212 L40,-212 C58,-160 56,-60 52,10 Z',c);
+ if(o.diag)u+=P('M-34,-196 L54,-28','none',30,INK,`pathLength="1" stroke-dasharray="${o.diag} 2"`)+P('M-34,-196 L54,-28','none',18,BG,`pathLength="1" stroke-dasharray="${o.diag} 2"`);
+ u+=G(0,-208,{s:.9,r:Math.sin(t*2.2+(o.k||0))*1.5},head(o,t));
+ u+=limb(`M6,-176 Q${(6+hd[0])/2+10},${(-176+hd[1])/2+40} ${hd[0]},${hd[1]}`,o.sl||c,30)+C(hd[0],hd[1],20,o.skin||SKIN,6);
+ s+=G(0,0,{r:o.lean||0},u);
+ if(o.lap)s+=P('M-62,-30 L60,-30','none',34,INK,`pathLength="1" stroke-dasharray="${o.lap} 2"`)+P('M-62,-30 L60,-30','none',22,BG,`pathLength="1" stroke-dasharray="${o.lap} 2"`);
+ if(o.buckle)s+=R(o.buckle==2?30:22,-54,o.buckle==2?52:44,48,8,'#dfe6ea',6)+(o.buckle==2?R(40,-42,20,24,4,RED,0):'');
+ return s}
