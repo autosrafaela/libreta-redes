@@ -1036,5 +1036,20 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-4760587632657870851",
     "notes": "Segunda 'Historia sobre ruedas' (64,2 s): el cinturón de tres puntos de Nils Bohlin (ex Saab, asientos eyectables; Volvo lo contrató en 1958; ~1 año de desarrollo; de serie en 1959 en Suecia/nórdicos; resistencia inicial; Volvo liberó la patente; NHTSA: baja al menos 45% el riesgo de morir). No se usó la cifra de 'un millón de vidas' ni fecha de liberación de la patente (las fuentes no coinciden). Fuentes: Volvo Cars (comunicado 50 años, https://www.volvocars.com/us/media/press-releases/6F9543144E1D82E3/), Lemelson-MIT (https://lemelson.mit.edu/resources/nils-bohlin), DPMA (https://www.dpma.de/en/explore/milestones/inventions-that-made-history/three-point-safety-belt), Wikipedia (https://en.wikipedia.org/wiki/Nils_Bohlin). Programado en las 4 redes (id 494077420). Ojo: hoy también sale a las 16:12 en YouTube el Short reprogramado de Bertha Benz. Se sumaron auto50 y seated a lib.js."
+  },
+  {
+    "id": "2026-12-31",
+    "theme": "hist-primer-auto",
+    "format": "historia-3d",
+    "hook": "El primer auto del mundo tenía tres ruedas, no tenía volante, y terminó contra una pared.",
+    "scheduled_at": "2026-12-31T19:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok",
+      "youtube"
+    ],
+    "planner_url": "",
+    "notes": "Tercera historia y primera en 3D (59,4 s). 19:12 por ser 31 de diciembre. Fuentes: Mercedes-Benz Group (patente 37435, 29/1/1886, 0,75 HP, 'birth certificate'), RAC (tres ruedas por la dirección, 0,75 HP, 10 mph), EBSCO y Autodesk (choque contra la pared), Wikipedia Karl Benz y HistoryHit (dote de Bertha)."
   }
 ]

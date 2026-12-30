@@ -1,0 +1,261 @@
+[
+{
+"escena": "gancho",
+"fx": "motor",
+"vol": 0.5
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "tres"
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "no"
+},
+{
+"escena": "gancho",
+"fx": "golpe",
+"vol": 1.1,
+"palabra": "pared",
+"mas": 0.12
+},
+{
+"escena": "gancho",
+"fx": "golpe",
+"vol": 0.7,
+"palabra": "pared",
+"mas": 0.3
+},
+{
+"escena": "gancho",
+"fx": "golpe",
+"vol": 0.5,
+"palabra": "pared",
+"mas": 0.52
+},
+{
+"escena": "taller",
+"fx": "pop",
+"vol": 0.5,
+"mas": 0.1
+},
+{
+"escena": "taller",
+"fx": "ding",
+"vol": 0.35,
+"palabra": "idea"
+},
+{
+"escena": "taller",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "un"
+},
+{
+"escena": "bertha",
+"fx": "ding",
+"vol": 0.22,
+"palabra": "plata",
+"mas": 0.1
+},
+{
+"escena": "bertha",
+"fx": "ding",
+"vol": 0.22,
+"palabra": "plata",
+"mas": 0.23
+},
+{
+"escena": "bertha",
+"fx": "ding",
+"vol": 0.22,
+"palabra": "plata",
+"mas": 0.36
+},
+{
+"escena": "bertha",
+"fx": "ding",
+"vol": 0.22,
+"palabra": "plata",
+"mas": 0.49
+},
+{
+"escena": "bertha",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "esposa"
+},
+{
+"escena": "bertha",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Sí"
+},
+{
+"escena": "ruedas",
+"fx": "motor",
+"vol": 0.45
+},
+{
+"escena": "ruedas",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "vuelta"
+},
+{
+"escena": "motor",
+"fx": "motor",
+"vol": 0.45
+},
+{
+"escena": "motor",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "palanca",
+"mas": -0.2
+},
+{
+"escena": "motor",
+"fx": "motor",
+"vol": 0.75,
+"palabra": "motor"
+},
+{
+"escena": "motor",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "caballo",
+"mas": -0.2
+},
+{
+"escena": "choque",
+"fx": "motor",
+"vol": 0.6
+},
+{
+"escena": "choque",
+"fx": "bocina",
+"vol": 0.4,
+"palabra": "perdió"
+},
+{
+"escena": "choque",
+"fx": "golpe",
+"vol": 1.2,
+"palabra": "chocó",
+"mas": 0.1
+},
+{
+"escena": "choque",
+"fx": "golpe",
+"vol": 0.8,
+"palabra": "chocó",
+"mas": 0.28
+},
+{
+"escena": "choque",
+"fx": "golpe",
+"vol": 0.6,
+"palabra": "chocó",
+"mas": 0.5
+},
+{
+"escena": "choque",
+"fx": "golpe",
+"vol": 0.4,
+"palabra": "chocó",
+"mas": 0.8
+},
+{
+"escena": "patente",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "aflojó",
+"mas": -0.2
+},
+{
+"escena": "patente",
+"fx": "golpe",
+"vol": 1.1,
+"palabra": "patente",
+"mas": -0.1
+},
+{
+"escena": "patente",
+"fx": "ding",
+"vol": 0.4,
+"palabra": "partida",
+"mas": -0.2
+},
+{
+"escena": "calle",
+"fx": "motor",
+"vol": 0.5
+},
+{
+"escena": "calle",
+"fx": "bocina",
+"vol": 0.4,
+"palabra": "calle"
+},
+{
+"escena": "calle",
+"fx": "ding",
+"vol": 0.35,
+"palabra": "16"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "papel",
+"mas": -0.3
+},
+{
+"escena": "cierre",
+"fx": "zum",
+"vol": 0.6,
+"palabra": "tuyo",
+"mas": -0.25
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Libreta"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "queda"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "guardado"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "lo"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "hace"
+},
+{
+"escena": "cierre",
+"fx": "ding",
+"vol": 0.6,
+"palabra": "libretaapp"
+}
+]

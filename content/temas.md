@@ -54,7 +54,7 @@
 
 ## Historias sobre ruedas (verificar cada dato antes de guionar)
 - hist-bertha-benz — El primer viaje largo en auto lo hizo una mujer, a escondidas (HECHA 29/12/2026)
-- hist-primer-auto — El primer auto del mundo: tres ruedas y una patente de 1886
+- hist-primer-auto — El primer auto del mundo: tres ruedas y una patente de 1886 (HECHA 31/12/2026, primera en 3D)
 - hist-rueda-1 / hist-rueda-2 — La evolución de la rueda: de la madera al neumático, y del neumático a hoy
 - hist-carburador-inyeccion — Del carburador a la inyección
 - hist-cinturon — El cinturón de tres puntos y la patente que se compartió (HECHA 30/12/2026)

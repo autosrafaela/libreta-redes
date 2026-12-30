@@ -10,4 +10,9 @@ Lectura: se van en los primeros 5 segundos, así que lo primero a cuidar es el g
 ## Reglas vigentes
 - (todavía ninguna: hacen falta 5 historias publicadas)
 
+## 2D contra 3D
+- 2D: Bertha (29/12) y el cinturón (30/12). 3D: desde El primer auto (31/12). Comparar salteo y segundos vistos a las 48 h de cada una.
+- Bertha a las ~17 h: 37,4 % de salteo, 11,4 s de promedio, 147 vistas en IG.
+- Ojo: el 31/12 y el 1/1 son feriados/fiestas, el alcance puede ser atípico.
+
 ## Historial de revisiones

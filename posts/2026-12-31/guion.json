@@ -1,0 +1,11 @@
+{"id":"2026-12-31","titulo":"El primer auto del mundo","voz":5,"voiceSpeed":1.07,"pronunciar":{"1885":"mil ochocientos ochenta y cinco","1886":"mil ochocientos ochenta y seis","29":"veintinueve","16":"dieciséis","Karl":"Carl","Benz":"Bents","Bertha":"Berta"},"scenes":[
+{"id":"gancho","say":"El primer auto del mundo tenía tres ruedas, no tenía volante, y terminó contra una pared."},
+{"id":"taller","say":"Alemania, 1885. Karl Benz trabajaba en una idea rara para la época: un carruaje sin caballos."},
+{"id":"bertha","say":"Años antes, la plata para salvar el taller la había puesto su esposa, Bertha. Sí, la del viaje a escondidas."},
+{"id":"ruedas","say":"¿Por qué tres ruedas? Porque no le encontraba la vuelta a doblar con dos adelante."},
+{"id":"motor","say":"Se manejaba con una palanca. Y el motor no llegaba ni a un caballo de fuerza."},
+{"id":"choque","say":"En las primeras pruebas perdió el control. Y chocó contra la pared."},
+{"id":"patente","say":"Pero no aflojó. El 29 de enero de 1886 pidió la patente. Para muchos, es la partida de nacimiento del auto."},
+{"id":"calle","say":"Ese año salió a la calle, a 16 kilómetros por hora."},
+{"id":"cierre","say":"El primer auto nació con un papel. El tuyo también merece su historia: en Libreta queda guardado lo que le hace el taller. Gratis, en libretaapp.com."}
+]}

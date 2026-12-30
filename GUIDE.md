@@ -63,6 +63,22 @@ Personajes propios: no dibujar personajes conocidos ni logos de marcas.
 7. Publicar como Reel/Short/video en **instagram, facebook, tiktok y youtube** (ver "Publicar"). YouTube: `youtubeData {title (≤90 caracteres), type:"short", privacy:"public", madeForKids:false, category:"AUTOS_VEHICLES", tags}`.
 Texto: gancho, 2 líneas de historia, la pregunta final, `👉 … gratis en libretaapp.com`, 5–8 hashtags con #HistoriasSobreRuedas.
 
+## CALIDAD 3D (desde el 31/12/2026)
+Pedido de Maxi: desde la tercera historia, **todas en 3D**, con la calidad de `posts/2026-12-31/` (El primer auto) o mejor, y **cada vez más realistas**.
+Todo lo de "FORMATO DIARIO" sigue igual (guion, voz, zócalo, subtítulos, cierre, sonido); cambia cómo se hace la imagen. El 2D de `tools/historias/` queda como plan B, y los carruseles como plan C.
+1. `guion.json` + `python3 tools/historias/voz.py posts/<fecha>` y `efectos.json`, igual que en 2D.
+2. `posts/<fecha>/mundo.js`: las escenas 3D. `import * as L from 'lib3d'` y `L.registrar({<id>(t,D,w){…}})`. Leer entero `tools/historias3d/lib3d.js` y `posts/2026-12-31/mundo.js` antes de empezar.
+   La biblioteca trae: `persona({saco|vestido, sombrero, bigote, barba, anteojos, delantal…})` con `.brazos(der,izq)`, `.cara(boca,ceja,mirada)`, `.parado()`, `.tick(t)`; `benz()`, `autoModerno()`, `celular()`, `calle()`, `taller()`, `estudio()`, `murito()`, `humo`, `polvo`, `luz('dia'|'taller'|'estudio')`, `camara(de,a,mira,mira2,p,fov)`, `lienzo` (texturas dibujadas), `torno`, `tubo`, `rb`.
+   Lo nuevo que sirva para otras historias (vehículos, personajes, lugares) se suma a `lib3d.js`. Hacer los escenarios y personajes propios de cada historia; no repetir los mismos.
+3. `posts/<fecha>/escenas.js`: solo los carteles 2D y la placa final, por encima del 3D. Los carteles van arriba (y≈190–240) y no pueden tapar caras.
+4. Cada escena con 2 planos como mínimo (general y primer plano), cámara siempre en movimiento suave, un gesto claro del personaje.
+5. Fotos: `node tools/historias3d/render3d.mjs posts/<fecha> --fotos 0.3,2,…` (2 por escena), mirarlas y corregir: manos que no agarran, cabezas cortadas, carteles sobre caras, objetos que flotan o se atraviesan.
+6. Render por tandas (24 cuadros/s, unos 30–40 minutos en total): correr `node tools/historias3d/render3d.mjs posts/<fecha> --segundos 470` en primer plano con 10 minutos de límite, y **repetir el mismo comando hasta que diga VIDEO LISTO** (sigue donde quedó). No dejarlo en segundo plano.
+   Si va a más de 1,5 s por cuadro, bajar geometría (menos segmentos, menos instancias), no la resolución.
+7. `sh tools/historias3d/hacer.sh posts/<fecha> <segundo de la portada>` → `reel.mp4` y `cover.jpg`. Mirar 20 cuadros del final y transcribir o escuchar la voz.
+**Más realismo, de a poco**: una mejora por semana, probada antes en fotos, y anotada acá abajo. Orden sugerido: texturas con relieve (cuero, madera, ladrillo) → desenfoque de fondo → proporciones y caras menos caricaturescas → ropa con pliegues → luz volumétrica y reflejos. Mantener las caras simpáticas: si queda "raro", volver atrás.
+- Mejoras hechas: (ninguna todavía)
+
 ## Revisión semanal de abandono (lunes)
 Objetivo: ver en qué momento se van y ajustar **solo si hace falta**. Se suma al resumen semanal y se registra en `content/aprendizajes.md`.
 - Datos: Instagram `IGRE30` (% que saltea en los primeros 3 s), `IGRE24` (segundos vistos en promedio), `IGRE23`, `IGRE11`, `IGRE21`, `IGRE12`; YouTube `YTVP06`, `YTVP08` (segundos promedio); Facebook `FBRE10`, `FBRE13`;
