@@ -1038,5 +1038,19 @@
     ],
     "lugar": "En la oficina de la gestoría o al lado de un auto, señalando el tablero (sin mostrar patentes); una sola toma",
     "hora_sugerida": "13:00"
+  },
+  {
+    "fecha": "2026-12-31",
+    "tema": "mantenimiento-predictivo",
+    "gancho": "Te propongo un propósito para el año nuevo que no vas a abandonar en febrero: dejar de acordarte de las cosas del auto.",
+    "guion": "Te propongo un propósito para el año nuevo que no vas a abandonar en febrero: dejar de acordarte de las cosas del auto. ¿Cuándo le cambiaste el aceite? ¿Y los filtros? ¿Las cubiertas cuándo se rotaron? Pasa mucho que nadie se acuerda, y nos enteramos cuando el auto avisa. Con Libreta, tu mecánico carga cada trabajo por patente, con los kilómetros, y la app te dice qué le toca según los kilómetros y el tiempo. Y te avisa antes de que venzan la VTV, el seguro y la patente. Vos solo manejás. Entrá gratis a libretaapp.com, el link está en mi perfil. ¡Feliz año!",
+    "caption": "Un propósito para 2027 que sí vas a cumplir 🥂🚗\n\nDejar de acordarte de cuándo toca el aceite, los filtros o las cubiertas.\n\nCon Libreta:\n🔧 Tu mecánico carga cada trabajo por patente\n📅 La app te dice qué le toca según km y tiempo\n✅ Te avisa antes de que venzan VTV, seguro y patente\n\n👉 Entrá gratis a libretaapp.com (link en mi perfil)\n\n¡Feliz año! 🎉\n\n#Rafaela #Santafe #Autos #Mecanica #AñoNuevo #Mantenimiento #Libreta",
+    "en_pantalla": [
+      "Propósito 2027",
+      "¿Qué le toca a tu auto?",
+      "Libreta te avisa"
+    ],
+    "lugar": "Al lado de tu auto con el capó abierto (sin mostrar la patente), o en la oficina con algo de brindis de fondo; una sola toma",
+    "hora_sugerida": "12:00"
   }
 ]
