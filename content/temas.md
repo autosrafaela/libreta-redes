@@ -58,7 +58,7 @@
 - hist-rueda-1 / hist-rueda-2 — La evolución de la rueda: de la madera al neumático, y del neumático a hoy
 - hist-carburador-inyeccion — Del carburador a la inyección
 - hist-cinturon — El cinturón de tres puntos y la patente que se compartió (HECHA 30/12/2026)
-- hist-limpiaparabrisas — La mujer que inventó el limpiaparabrisas
+- hist-limpiaparabrisas — La mujer que inventó el limpiaparabrisas (HECHA 1/1/2027, 3D)
 - hist-semaforo — Cómo nació el semáforo
 - hist-ford-t — La línea de montaje y el auto para todos
 - hist-torino-nurburgring — El Torino en las 84 horas de Nürburgring (1969)

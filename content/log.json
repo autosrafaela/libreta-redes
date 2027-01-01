@@ -1051,5 +1051,20 @@
     ],
     "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=4898551933150449310",
     "notes": "Tercera historia y primera en 3D (59,4 s). 19:12 por ser 31 de diciembre. Fuentes: Mercedes-Benz Group (patente 37435, 29/1/1886, 0,75 HP, 'birth certificate'), RAC (tres ruedas por la dirección, 0,75 HP, 10 mph), EBSCO y Autodesk (choque contra la pared), Wikipedia Karl Benz y HistoryHit (dote de Bertha). Programado en las 4 redes (id 494682293)."
+  },
+  {
+    "id": "2027-01-01",
+    "theme": "hist-limpiaparabrisas",
+    "format": "historia-3d",
+    "hook": "Cada vez que llueve, usás un invento que a su creadora no le dejó ni un peso.",
+    "scheduled_at": "2027-01-01T21:12:00-03:00",
+    "networks": [
+      "instagram",
+      "facebook",
+      "tiktok",
+      "youtube"
+    ],
+    "planner_url": "https://app.metricool.com/planner/calendar?blogId=7490896&openWithPostUuid=-4223611812557339553",
+    "notes": "Cuarta historia, segunda en 3D (62,9 s): Mary Anderson (Birmingham, Alabama) ve en Nueva York en invierno que el conductor del tranvía no ve nada por la nieve; inventa un brazo con goma que se mueve con una palanca desde adentro; patente 743.801 del 10/11/1903; una empresa de Canadá le contesta que no tiene valor comercial (otros decían que distraía al conductor); la patente vence (1920) sin que cobre nada; Salón de la Fama de los Inventores en 2011. El año del viaje no coincide entre fuentes (1902/1903): se dijo 'principios del 1900'. No se usó cuándo se volvió equipo de serie (fuentes no coinciden: 1913, 1916 o principios de los 20). Fuentes: Lemelson-MIT (https://lemelson.mit.edu/resources/mary-anderson), History.com (https://www.history.com/this-day-in-history/november-10/mary-anderson-patents-windshield-wiper), Wikipedia (https://en.wikipedia.org/wiki/Mary_Anderson_(inventor)), Popular Science (https://www.popsci.com/technology/windshield-wiper-history-mary-anderson/). Nuevo en lib3d: tranvia, ciudad (nieve/lluvia), nieve, lluvia, vidrioNieve, limpias, oficina. Programado en las 4 redes (id 497734736). Los Shorts de YouTube del 31/12 figuran con ERROR en Metricool pero están publicados (solo falló la miniatura): no se reprogramaron."
   }
 ]
