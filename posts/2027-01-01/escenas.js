@@ -1,0 +1,14 @@
+// carteles 2D por encima del 3D
+const ESC={
+gancho(t,D,w){const u=w('usás'),p=w('peso');return t<u?sign(540,215,0,170,['CADA VEZ','QUE LLUEVE…'],72,CREAM,INK,pop(t,.05),-2):t<w('ni')-.1?sign(540,235,0,130,'UN INVENTO',72,AMB,INK,pop(t,w('invento')-.1),2):sign(540,235,0,130,'¡NI UN PESO!',80,RED,'#fff',pop(t,w('ni')-.1),-3)},
+tranvia(t,D,w){const n=w('Nieva'),ma=w('Mary');return t<n?sign(540,235,0,130,'NUEVA YORK, 1900s',60,CREAM,INK,pop(t,.1),-2):t<ma?sign(540,235,0,130,'NIEVA',72,CREAM,INK,pop(t,n),3):sign(540,225,0,150,'MARY ANDERSON',70,AMB,INK,pop(t,ma),-2)},
+chofer(t,D,w){const a=w('Abre'),c=w('cada');return t<a?sign(540,235,0,130,'NO VE NADA',76,CREAM,INK,pop(t,w('ve')-.1),-3):t<c?sign(540,235,0,130,'¡SACA LA CABEZA!',66,AMB,INK,pop(t,w('saca')-.1),2):sign(540,235,0,130,'¡CON LA MANO!',72,RED,'#fff',pop(t,w('limpiar')-.1),-2)},
+idea(t,D,w){const y=w('¿y');return t<y?sign(540,225,0,130,'SE LE OCURRE ALGO',62,CREAM,INK,pop(t,w('ocurre')-.1),-2):sign(540,225,0,170,['¿Y SI SE LIMPIA','DESDE ADENTRO?'],66,AMB,INK,pop(t,y),2)},
+invento(t,D,w){const b=w('brazo'),i=w('Ida');return t<b?sign(540,235,0,130,'UNA PALANCA',74,CREAM,INK,pop(t,w('palanca')-.1),-2):t<i?sign(540,225,0,170,['UN BRAZO','CON UNA GOMA'],70,AMB,INK,pop(t,b),2):sign(540,235,0,130,'¡IDA Y VUELTA!',76,AMB,INK,pop(t,i),-3)},
+patente(t,D,w){return sign(540,230,0,170,['10 DE NOVIEMBRE','DE 1903'],70,AMB,INK,pop(t,w('10')-.1),-2)},
+rechazo(t,D,w){const l=w('Le'),o=w('Otros');return t<l?sign(540,235,0,130,'UNA EMPRESA DE CANADÁ',56,CREAM,INK,pop(t,w('empresa')-.1),-2):t<o?sign(540,225,0,170,['"NO TIENE VALOR','COMERCIAL"'],66,RED,'#fff',pop(t,w('valor')-.2),2):sign(540,225,0,170,['"VA A DISTRAER','AL CONDUCTOR"'],64,CREAM,INK,pop(t,w('distraer')-.2),-2)},
+hoy(t,D,w){const h=w('Hoy');return t<h?sign(540,235,0,130,'NO COBRÓ NADA',72,RED,'#fff',pop(t,w('cobrara')-.1),-3):sign(540,225,0,170,['HOY LO TIENEN','TODOS LOS AUTOS'],66,AMB,INK,pop(t,w('todos')-.2),2)},
+fama(t,D,w){const s=w('Salón');return t<s?sign(540,235,0,130,'RECIÉN EN 2011',72,CREAM,INK,pop(t,w('2011')-.1),-2):sign(540,225,0,170,['SALÓN DE LA FAMA','DE LOS INVENTORES'],62,AMB,INK,pop(t,s),2)},
+cierre(t,D,w){const c=w('Lo')-.2,l=w('Libreta'),u=w('libretaapp'),f=pop(t,u-.1);return (t<c?sign(540,235,0,130,'QUEDÓ EN UN PAPEL',64,CREAM,INK,pop(t,w('papel')-.3),-2):f?'':sign(540,190,0,120,t<l?'¿Y LO DE TU AUTO?':'QUEDA EN LIBRETA',64,AMB,INK,pop(t,t<l?c+.15:l),-2))+
+ (f?G(0,0,{o:clamp((t-u+.1)*4)},R(0,0,1080,1920,0,'rgba(20,22,28,.86)',0))+G(540,640,{s:f},`<image href="${LOGO}" x="-90" y="-250" width="180" height="180"/>`+T(0,30,'¿SABÍAS QUIÉN',66,'#fff')+T(0,108,'LO INVENTÓ?',66,'#fff')+T(0,172,'Contame en los comentarios',40,'#c9ced8',{w:600,ff:'Barlow'})+G(0,310,{s:1+.025*Math.sin(t*7)},R(-390,-72,780,144,40,AMB,0)+T(0,24,'libretaapp.com',84,INK))):'')}
+};

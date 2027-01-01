@@ -1,0 +1,57 @@
+{
+"id": "2027-01-01",
+"titulo": "La mujer que inventó el limpiaparabrisas",
+"voz": 5,
+"voiceSpeed": 1.05,
+"pronunciar": {
+"1903": "mil novecientos tres",
+"1900": "mil novecientos",
+"10": "diez",
+"Mary": "Méri",
+"Anderson": "Ánderson",
+"York": "Iork",
+"2011": "dos mil once"
+},
+"scenes": [
+{
+"id": "gancho",
+"say": "Cada vez que llueve, usás un invento que a su creadora no le dejó ni un peso."
+},
+{
+"id": "tranvia",
+"say": "Nueva York, principios del 1900. Nieva, y Mary Anderson viaja en tranvía."
+},
+{
+"id": "chofer",
+"say": "El conductor no ve nada. Abre la ventana, saca la cabeza, y cada tanto frena para limpiar el vidrio con la mano."
+},
+{
+"id": "idea",
+"say": "Y a Mary se le ocurre algo: ¿y si se pudiera limpiar desde adentro?"
+},
+{
+"id": "invento",
+"say": "Una palanca al lado del conductor, y un brazo con una goma que barre el vidrio. Ida y vuelta."
+},
+{
+"id": "patente",
+"say": "El 10 de noviembre de 1903 le dan la patente."
+},
+{
+"id": "rechazo",
+"say": "Se la ofrece a una empresa de Canadá. Le contestan que no tiene valor comercial. Otros decían que iba a distraer al conductor."
+},
+{
+"id": "hoy",
+"say": "La patente venció sin que ella cobrara nada. Hoy, lo tienen todos los autos."
+},
+{
+"id": "fama",
+"say": "Recién en 2011 la sumaron al Salón de la Fama de los inventores de Estados Unidos."
+},
+{
+"id": "cierre",
+"say": "Su idea quedó en un papel que nadie miró. Lo de tu auto no se pierde: en Libreta queda guardado cada trabajo del taller. Gratis, en libretaapp.com."
+}
+]
+}

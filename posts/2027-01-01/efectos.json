@@ -1,0 +1,246 @@
+[
+{
+"escena": "gancho",
+"fx": "motor",
+"vol": 0.35
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "llueve",
+"mas": -0.1
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "invento",
+"mas": -0.1
+},
+{
+"escena": "gancho",
+"fx": "golpe",
+"vol": 1.0,
+"palabra": "ni",
+"mas": -0.05
+},
+{
+"escena": "tranvia",
+"fx": "ding",
+"vol": 0.45,
+"mas": 0.2
+},
+{
+"escena": "tranvia",
+"fx": "ding",
+"vol": 0.35,
+"mas": 0.45
+},
+{
+"escena": "tranvia",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Nieva"
+},
+{
+"escena": "tranvia",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Mary"
+},
+{
+"escena": "chofer",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "ve",
+"mas": -0.1
+},
+{
+"escena": "chofer",
+"fx": "zum",
+"vol": 0.5,
+"palabra": "saca",
+"mas": -0.15
+},
+{
+"escena": "chofer",
+"fx": "golpe",
+"vol": 0.6,
+"palabra": "frena"
+},
+{
+"escena": "chofer",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "limpiar",
+"mas": -0.1
+},
+{
+"escena": "idea",
+"fx": "ding",
+"vol": 0.6,
+"palabra": "ocurre"
+},
+{
+"escena": "idea",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "¿y"
+},
+{
+"escena": "invento",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "palanca",
+"mas": -0.1
+},
+{
+"escena": "invento",
+"fx": "chispa",
+"vol": 0.35,
+"palabra": "brazo"
+},
+{
+"escena": "invento",
+"fx": "zum",
+"vol": 0.45,
+"palabra": "barre"
+},
+{
+"escena": "invento",
+"fx": "zum",
+"vol": 0.45,
+"palabra": "Ida"
+},
+{
+"escena": "invento",
+"fx": "zum",
+"vol": 0.45,
+"palabra": "vuelta"
+},
+{
+"escena": "patente",
+"fx": "golpe",
+"vol": 1.1,
+"palabra": "patente",
+"mas": -0.1
+},
+{
+"escena": "patente",
+"fx": "ding",
+"vol": 0.4,
+"palabra": "10",
+"mas": -0.1
+},
+{
+"escena": "rechazo",
+"fx": "telegrafo",
+"vol": 0.4,
+"palabra": "ofrece"
+},
+{
+"escena": "rechazo",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "empresa",
+"mas": -0.1
+},
+{
+"escena": "rechazo",
+"fx": "golpe",
+"vol": 0.8,
+"palabra": "valor",
+"mas": -0.2
+},
+{
+"escena": "rechazo",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "distraer",
+"mas": -0.2
+},
+{
+"escena": "hoy",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "cobrara",
+"mas": -0.1
+},
+{
+"escena": "hoy",
+"fx": "motor",
+"vol": 0.35,
+"palabra": "Hoy"
+},
+{
+"escena": "hoy",
+"fx": "ding",
+"vol": 0.4,
+"palabra": "todos",
+"mas": -0.2
+},
+{
+"escena": "fama",
+"fx": "ding",
+"vol": 0.5,
+"palabra": "2011",
+"mas": -0.1
+},
+{
+"escena": "fama",
+"fx": "corcho",
+"vol": 0.5,
+"palabra": "Salón"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "papel",
+"mas": -0.3
+},
+{
+"escena": "cierre",
+"fx": "zum",
+"vol": 0.6,
+"palabra": "Lo",
+"mas": -0.2
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Libreta"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "queda"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "guardado"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "cada"
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "trabajo"
+},
+{
+"escena": "cierre",
+"fx": "ding",
+"vol": 0.6,
+"palabra": "libretaapp"
+}
+]
