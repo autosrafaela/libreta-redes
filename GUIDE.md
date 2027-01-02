@@ -64,7 +64,7 @@ Personajes propios: no dibujar personajes conocidos ni logos de marcas.
 Texto: gancho, 2 líneas de historia, la pregunta final, `👉 … gratis en libretaapp.com`, 5–8 hashtags con #HistoriasSobreRuedas.
 
 ## CALIDAD 3D (desde el 31/12/2026)
-Pedido de Maxi: desde la tercera historia, **todas en 3D**, con la calidad de `posts/2026-12-31/` (El primer auto) o mejor, y **cada vez más realistas**.
+Pedido de Maxi: desde la tercera historia, **todas en 3D**, con la calidad de `posts/2026-12-31/` (El primer auto) o mejor.
 Todo lo de "FORMATO DIARIO" sigue igual (guion, voz, zócalo, subtítulos, cierre, sonido); cambia cómo se hace la imagen. El 2D de `tools/historias/` queda como plan B, y los carruseles como plan C.
 1. `guion.json` + `python3 tools/historias/voz.py posts/<fecha>` y `efectos.json`, igual que en 2D.
 2. `posts/<fecha>/mundo.js`: las escenas 3D. `import * as L from 'lib3d'` y `L.registrar({<id>(t,D,w){…}})`. Leer entero `tools/historias3d/lib3d.js` y `posts/2026-12-31/mundo.js` antes de empezar.
@@ -76,8 +76,9 @@ Todo lo de "FORMATO DIARIO" sigue igual (guion, voz, zócalo, subtítulos, cierr
 6. Render por tandas (24 cuadros/s, unos 30–40 minutos en total): correr `node tools/historias3d/render3d.mjs posts/<fecha> --segundos 470` en primer plano con 10 minutos de límite, y **repetir el mismo comando hasta que diga VIDEO LISTO** (sigue donde quedó). No dejarlo en segundo plano.
    Si va a más de 1,5 s por cuadro, bajar geometría (menos segmentos, menos instancias), no la resolución.
 7. `sh tools/historias3d/hacer.sh posts/<fecha> <segundo de la portada>` → `reel.mp4` y `cover.jpg`. Mirar 20 cuadros del final y transcribir o escuchar la voz.
-**Más realismo, de a poco**: una mejora por semana, probada antes en fotos, y anotada acá abajo. Orden sugerido: texturas con relieve (cuero, madera, ladrillo) → desenfoque de fondo → proporciones y caras menos caricaturescas → ropa con pliegues → luz volumétrica y reflejos. Mantener las caras simpáticas: si queda "raro", volver atrás.
-- Mejoras hechas: (ninguna todavía)
+**El estilo visual queda como está** (decisión de Maxi, 2/1/2027): el look de `posts/2026-12-31/` y `posts/2027-01-01/` es el que le gusta. NO sumar efectos ni cambiar el acabado (desenfoque de fondo, oclusión, viñeta, brillos, texturas nuevas, caras distintas) sin su OK.
+- Probado y descartado por Maxi: desenfoque de fondo + N8AO + viñeta (repos `postprocessing` y `n8ao`).
+- Meta a futuro: videos realistas, tipo filmados. Él va a avisar cuándo. Opciones ya averiguadas: Figma Weave (pago) o modelos abiertos como Wan 2.2 / LTX-2, que necesitan una placa de video de 24 GB o más.
 
 ## Revisión semanal de abandono (lunes)
 Objetivo: ver en qué momento se van y ajustar **solo si hace falta**. Se suma al resumen semanal y se registra en `content/aprendizajes.md`.
