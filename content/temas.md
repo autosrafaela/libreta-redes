@@ -53,7 +53,6 @@
 - bateria-calor — ¿V o F? "La batería solo se muere en invierno": el calor también la gasta; señales de que está floja; la fecha del cambio queda en Libreta (diciembre/enero)
 
 ## Historias sobre ruedas (verificar cada dato antes de guionar)
-- **PEDIDO DE MAXI PARA EL 2/1/2027: hist-torino-nurburgring.** Hacer esta hoy, sí o sí. (Los pedidos de Maxi van siempre antes que cualquier otro tema.)
 - hist-bertha-benz — El primer viaje largo en auto lo hizo una mujer, a escondidas (HECHA 29/12/2026)
 - hist-primer-auto — El primer auto del mundo: tres ruedas y una patente de 1886 (HECHA 31/12/2026, primera en 3D)
 - hist-rueda-1 / hist-rueda-2 — La evolución de la rueda: de la madera al neumático, y del neumático a hoy
@@ -62,6 +61,6 @@
 - hist-limpiaparabrisas — La mujer que inventó el limpiaparabrisas (HECHA 1/1/2027, 3D)
 - hist-semaforo — Cómo nació el semáforo
 - hist-ford-t — La línea de montaje y el auto para todos
-- hist-torino-nurburgring — El Torino en las 84 horas de Nürburgring (1969)
+- hist-torino-nurburgring — El Torino en las 84 horas de Nürburgring (1969) (HECHA 2/1/2027, 3D, pedido de Maxi)
 - hist-airbag, hist-frenos-disco, hist-arranque-manija (del arranque a manija al botón), hist-gps, hist-patentes-ar, hist-gnc-ar
 - Soluciones en formato historia: qué hacer si se corta la correa, si recalienta, si te quedás sin batería, si pinchás en la ruta
