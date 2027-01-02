@@ -60,7 +60,7 @@ Personajes propios: no dibujar personajes conocidos ni logos de marcas.
 4. `posts/<fecha>/efectos.json`: `[{escena, palabra?, mas?, fx, vol}]`, con fx: pop, golpe, ding, chispa, bocina, corcho, telegrafo, motor.
 5. Revisar ANTES de renderizar: `node tools/historias/render.mjs posts/<fecha> --fotos 0.1,3,7,…` (2 cuadros por escena, quedan en `.tmp/`), mirarlos y corregir textos cortados, tapados o encimados.
 6. `sh tools/historias/hacer.sh posts/<fecha> <segundo de la portada>` → `reel.mp4` y `cover.jpg`. Mirar 5–6 cuadros del final.
-7. Publicar como Reel/Short/video en **instagram, facebook, tiktok y youtube** (ver "Publicar"). YouTube: `youtubeData {title (≤90 caracteres), type:"short", privacy:"public", madeForKids:false, category:"AUTOS_VEHICLES", tags}`.
+7. Publicar como Reel/video en **instagram, facebook y tiktok** (ver "Publicar"). **YouTube NO se programa: lo sube Maxi a mano** (pedido del 2/1/2027, porque Metricool llega a su límite diario de subidas). Dejarle siempre el video para descargar y los textos de YouTube: título (≤90 caracteres), descripción con libretaapp.com y 3 a 5 hashtags, etiquetas separadas por coma, y aclarar: "No es contenido para niños" y categoría Autos y vehículos.
 Texto: gancho, 2 líneas de historia, la pregunta final, `👉 … gratis en libretaapp.com`, 5–8 hashtags con #HistoriasSobreRuedas.
 
 ## CALIDAD 3D (desde el 31/12/2026)
