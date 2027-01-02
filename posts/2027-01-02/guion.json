@@ -1,0 +1,50 @@
+{
+ "id": "2027-01-02",
+ "titulo": "El Torino en las 84 horas de Nürburgring",
+ "voz": 5,
+ "voiceSpeed": 1.05,
+ "pronunciar": {
+  "1969": "mil novecientos sesenta y nueve",
+  "334": "trescientas treinta y cuatro",
+  "84": "ochenta y cuatro",
+  "Nürburgring": "Núrburgring"
+ },
+ "scenes": [
+  {
+   "id": "gancho",
+   "say": "En 1969, un auto hecho en Córdoba corrió 84 horas seguidas en Alemania. Y dio más vueltas que todos."
+  },
+  {
+   "id": "equipo",
+   "say": "Eran tres Torino blancos, fabricados en Santa Isabel. El jefe de equipo era Juan Manuel Fangio."
+  },
+  {
+   "id": "pista",
+   "say": "La pista: Nürburgring, el Infierno Verde, de las más difíciles del mundo. Día y noche, sin parar."
+  },
+  {
+   "id": "lluvia",
+   "say": "Hubo lluvia, viento y niebla. Y dos de los tres Torino quedaron afuera."
+  },
+  {
+   "id": "solo",
+   "say": "Quedaba uno solo, el número tres. Y siguió. Vuelta tras vuelta."
+  },
+  {
+   "id": "escape",
+   "say": "Pero cerca del final se rompe el caño de escape. Hace demasiado ruido, y lo penalizan."
+  },
+  {
+   "id": "final",
+   "say": "Dio 334 vueltas, más que nadie. Pero con las penalizaciones, terminó cuarto."
+  },
+  {
+   "id": "hazana",
+   "say": "Igual, para la Argentina fue una hazaña: un auto nacional, aguantando contra los mejores de Europa."
+  },
+  {
+   "id": "cierre",
+   "say": "Ese Torino aguantó porque lo cuidaron vuelta por vuelta. El tuyo también: en Libreta queda cada trabajo del taller. Gratis, en libretaapp.com."
+  }
+ ]
+}

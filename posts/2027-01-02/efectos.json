@@ -1,0 +1,250 @@
+[
+{
+"escena": "gancho",
+"fx": "motor",
+"vol": 0.4
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "1969",
+"mas": -0.1
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Córdoba",
+"mas": -0.1
+},
+{
+"escena": "gancho",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Alemania",
+"mas": -0.1
+},
+{
+"escena": "gancho",
+"fx": "golpe",
+"vol": 1.0,
+"palabra": "vueltas",
+"mas": -0.1
+},
+{
+"escena": "equipo",
+"fx": "motor",
+"vol": 0.3
+},
+{
+"escena": "equipo",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "tres",
+"mas": -0.1
+},
+{
+"escena": "equipo",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Santa",
+"mas": -0.1
+},
+{
+"escena": "equipo",
+"fx": "ding",
+"vol": 0.5,
+"palabra": "Juan",
+"mas": -0.1
+},
+{
+"escena": "pista",
+"fx": "zum",
+"vol": 0.5,
+"palabra": "Nür",
+"mas": -0.1
+},
+{
+"escena": "pista",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Infierno",
+"mas": -0.1
+},
+{
+"escena": "pista",
+"fx": "motor",
+"vol": 0.35,
+"palabra": "Día",
+"mas": -0.1
+},
+{
+"escena": "pista",
+"fx": "zum",
+"vol": 0.5,
+"palabra": "sin",
+"mas": 0
+},
+{
+"escena": "lluvia",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "lluvia",
+"mas": -0.1
+},
+{
+"escena": "lluvia",
+"fx": "golpe",
+"vol": 0.9,
+"palabra": "dos",
+"mas": -0.1
+},
+{
+"escena": "solo",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "uno",
+"mas": -0.1
+},
+{
+"escena": "solo",
+"fx": "zum",
+"vol": 0.6,
+"palabra": "Vuelta",
+"mas": -0.2
+},
+{
+"escena": "solo",
+"fx": "motor",
+"vol": 0.35,
+"palabra": "tras",
+"mas": 0
+},
+{
+"escena": "escape",
+"fx": "pop",
+"vol": 0.4,
+"palabra": "cerca",
+"mas": -0.1
+},
+{
+"escena": "escape",
+"fx": "chispa",
+"vol": 0.5,
+"palabra": "rompe",
+"mas": -0.05
+},
+{
+"escena": "escape",
+"fx": "golpe",
+"vol": 0.8,
+"palabra": "rompe",
+"mas": 0
+},
+{
+"escena": "escape",
+"fx": "bocina",
+"vol": 0.35,
+"palabra": "ruido",
+"mas": -0.1
+},
+{
+"escena": "escape",
+"fx": "golpe",
+"vol": 0.9,
+"palabra": "penalizan",
+"mas": -0.1
+},
+{
+"escena": "final",
+"fx": "ding",
+"vol": 0.5,
+"palabra": "334",
+"mas": -0.1
+},
+{
+"escena": "final",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "más",
+"mas": -0.1
+},
+{
+"escena": "final",
+"fx": "golpe",
+"vol": 0.8,
+"palabra": "cuarto",
+"mas": -0.1
+},
+{
+"escena": "hazana",
+"fx": "corcho",
+"vol": 0.5,
+"palabra": "hazaña",
+"mas": -0.1
+},
+{
+"escena": "hazana",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "auto",
+"mas": -0.1
+},
+{
+"escena": "hazana",
+"fx": "ding",
+"vol": 0.5,
+"palabra": "mejores",
+"mas": -0.1
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "cuidaron",
+"mas": -0.2
+},
+{
+"escena": "cierre",
+"fx": "zum",
+"vol": 0.6,
+"palabra": "El",
+"mas": -0.2
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.5,
+"palabra": "Libreta",
+"mas": 0
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "queda",
+"mas": 0
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "cada",
+"mas": 0
+},
+{
+"escena": "cierre",
+"fx": "pop",
+"vol": 0.35,
+"palabra": "trabajo",
+"mas": 0
+},
+{
+"escena": "cierre",
+"fx": "ding",
+"vol": 0.6,
+"palabra": "libretaapp",
+"mas": 0
+}
+]
